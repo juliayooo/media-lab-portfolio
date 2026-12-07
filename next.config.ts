@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import projects from "./content/projects.json";
+import tangibleMedia from "./content/labs/tangible-media";
 
 // Only this site, plus the YouTube and Figma embeds and YouTube thumbnails, may load content.
 // 'wasm-unsafe-eval' lets the 3D model's decompressor run; inline scripts and styles are needed by Next.js and the 3D labels.
@@ -40,17 +41,15 @@ const nextConfig: NextConfig = {
   images: {
     remotePatterns: [{ protocol: "https", hostname: "i.ytimg.com" }],
   },
-  // Keep old Cargo URLs working.
+  // Old juliayoo.com and Cargo URLs land on the work's lab page, or on the first lab.
   async redirects() {
+    const inLab = new Set(tangibleMedia.categories.flatMap((c) => c.groups.flatMap((g) => g.works)));
+    const to = (slug: string) => (inLab.has(slug) ? `/tangible-media/${slug}` : "/tangible-media");
     return [
-      ...projects.map((p) => ({
-        source: `/${p.slug}`,
-        destination: `/${p.section}/${p.slug}`,
-        permanent: true,
-      })),
-      { source: "/information", destination: "/about", permanent: true },
-      { source: "/all-projects", destination: "/art", permanent: true },
-      { source: "/set-a", destination: "/", permanent: true },
+      ...projects.flatMap((p) => [`/${p.slug}`, `/art/${p.slug}`, `/professional/${p.slug}`].map((source) => ({ source, destination: to(p.slug), permanent: false }))),
+      { source: "/art", destination: "/tangible-media", permanent: false },
+      { source: "/professional", destination: "/tangible-media", permanent: false },
+      { source: "/information", destination: "/about", permanent: false },
     ];
   },
 };

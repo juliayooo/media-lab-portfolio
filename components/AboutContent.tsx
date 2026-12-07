@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { aboutBio, media } from "@/lib/content";
+import { SKILLS } from "@/content/skills";
 
 const IMAGES = [
   { src: "/media/BookScanCenter28.jpg", alt: "Julia Yoo" },
@@ -15,6 +16,17 @@ export default function AboutContent({ id }: { id?: string }) {
         <div className="about-text">
           {aboutBio().map((p, i) => <p key={i}>{p}</p>)}
         </div>
+        <section className="about-skills" aria-labelledby="skills-heading">
+          <h2 id="skills-heading" className="eyebrow mono">Skills &amp; technologies</h2>
+          <dl>
+            {SKILLS.map((g) => (
+              <div key={g.area}>
+                <dt className="mono">{g.area}</dt>
+                <dd>{g.items.join(" · ")}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
         <div className="about-media">
           {IMAGES.map((im) => {
             const d = media[im.src] ?? { w: 1000, h: 1250 };

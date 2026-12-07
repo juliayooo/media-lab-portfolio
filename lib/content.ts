@@ -23,7 +23,7 @@ export type Project = {
 
 export type CvSection = {
   heading: string;
-  entries: { year?: string; text: string; detail?: string; links: { url: string; label: string }[] }[];
+  entries: { year?: string; text: string; detail?: string; bullets?: string[]; skills?: string; links: { url: string; label: string }[] }[];
 };
 
 export const projects = projectsJson as Project[];

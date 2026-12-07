@@ -3,21 +3,20 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { SITE } from "@/lib/content";
+import { LABS } from "@/lib/labs";
 import { SocialIcon } from "./Icons";
 
+// One tab per lab, then About and CV.
 const LINKS = [
-  { href: "/#professional", label: "Professional" },
-  { href: "/#objects", label: "Objects" },
-  { href: "/#video", label: "Video" },
-  { href: "/#about", label: "About" },
-  { href: "/#cv", label: "CV" },
+  ...LABS.map((l) => ({ href: `/${l.slug}`, label: l.name })),
+  { href: "/about", label: "About" },
+  { href: "/cv", label: "CV" },
 ];
 
 export default function Header() {
   const path = usePathname();
   const [open, setOpen] = useState(false);
   useEffect(() => setOpen(false), [path]);
-  const home = path === "/";
 
   // The phone menu closes with Escape, or a tap anywhere outside it.
   const header = useRef<HTMLElement>(null);
@@ -31,8 +30,8 @@ export default function Header() {
   }, [open]);
 
   return (
-    <header ref={header} className={`site-header${home ? " overlay" : ""}${open ? " menu-open" : ""}`}>
-      <Link href="/" className="brand" aria-label="Julia Yoo, home" onClick={() => setOpen(false)}>JULIA YOO</Link>
+    <header ref={header} className={`site-header${open ? " menu-open" : ""}`}>
+      <Link href={`/${LABS[0].slug}`} className="brand" aria-label="Julia Yoo, home" onClick={() => setOpen(false)}>JULIA YOO</Link>
       <button className="nav-toggle mono" aria-expanded={open} aria-controls="site-nav" onClick={() => setOpen((o) => !o)}>
         {open ? "Close" : "Menu"}
       </button>

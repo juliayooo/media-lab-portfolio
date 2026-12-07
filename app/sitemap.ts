@@ -1,13 +1,13 @@
 import type { MetadataRoute } from "next";
-import { href, projects } from "@/lib/content";
+import { labHref, labSlugs, LABS } from "@/lib/labs";
 
 const SITE = "https://juliayoo.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
-    { url: SITE, changeFrequency: "monthly", priority: 1 },
+    ...LABS.map((l) => ({ url: `${SITE}/${l.slug}`, priority: 1 })),
     { url: `${SITE}/about` },
     { url: `${SITE}/cv` },
-    ...projects.map((p) => ({ url: `${SITE}${href(p)}` })),
+    ...LABS.flatMap((l) => labSlugs(l).map((s) => ({ url: `${SITE}${labHref(l, s)}` }))),
   ];
 }

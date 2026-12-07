@@ -348,7 +348,7 @@ function Ribbon() {
 }
 
 function TvScreen() {
-  const { progress } = useShared();
+  const shared = useContext(Ctx); // null outside the house (the single-object viewer): always plays
   const [video] = useState(() => {
     const v = document.createElement("video");
     Object.assign(v, { muted: true, loop: true, playsInline: true, preload: "metadata" });
@@ -361,7 +361,7 @@ function TvScreen() {
     return () => { video.pause(); video.removeAttribute("src"); video.load(); tex.dispose(); };
   }, [video, tex]);
   useFrame(() => {
-    const near = weight(progress.current, ROOM_INDEX.sculptural) > 0.05;
+    const near = !shared || weight(shared.progress.current, ROOM_INDEX.sculptural) > 0.05;
     if (near && video.paused) video.play().catch(() => {});
     if (!near && !video.paused) video.pause();
   });
@@ -456,11 +456,11 @@ function cover(tex: THREE.Texture, w: number, h: number, crop = 0) {
 function Projection({ src, w, h, index, ...mesh }: { src: string; w: number; h: number; index: number } & React.ComponentProps<"mesh">) {
   const raw = useTexture(src);
   const map = useMemo(() => cover(raw, w, h), [raw, w, h]);
-  const { progress } = useShared();
+  const shared = useContext(Ctx); // null outside the house: fully shown
   const hot = useContext(HotCtx);
   const mat = useRef<THREE.MeshBasicMaterial>(null!);
   useFrame(() => {
-    mat.current.opacity = weight(progress.current, index);
+    mat.current.opacity = shared ? weight(shared.progress.current, index) : 1;
     mat.current.color.setScalar(hot ? 1.12 : 0.96);
   });
   return <mesh {...mesh}><planeGeometry args={[w, h]} /><meshBasicMaterial ref={mat} map={map} transparent opacity={0} toneMapped={false} side={THREE.DoubleSide} /></mesh>;
@@ -1635,3 +1635,72 @@ useGLTF.preload("/scene/grass.glb");
   ...["cart", "sign", "wics", "instruments", "mirrors", "shirts", "turnoff", "granny", "catalogue", "tote"].map((n) => `board-${n}.webp`),
 ].forEach((file) => useTexture.preload(`/scene/tex/${file}`));
 useTexture.preload(GORILLAZ_SLIDES); // one set, the way Slideshow asks for it
+
+/**
+ * Each work's object on its own, for the single-object viewer: the same pieces its <Work> wraps in the house,
+ * in the same (room-local) coordinates. The viewer centres and frames whatever it is given.
+ */
+export const WORK_MODELS: Record<string, () => React.ReactElement> = {
+  polaroid: () => (
+    <group>
+      <Surfaced name="polaroid-table" kind="wood" />
+      <Solid name="camera" color="#ffffff" roughness={0.85} vertexColors />
+      <Ribbon />
+    </group>
+  ),
+  landline: () => (
+    <group>
+      <Surfaced name="landline-table" kind="wood" />
+      <Landline position={[107, 14.2, -36]} rotation={0.18} />
+    </group>
+  ),
+  "rock-and-log": () => (
+    <group>
+      <Surfaced name="tv-stand" kind="wood" />
+      <Solid name="tv" color="#111111" roughness={0.3} />
+      <Solid name="log" color="#6f7a3d" roughness={0.95} />
+      <Suspense fallback={null}><TvScreen /></Suspense>
+      <Solid name="rock" color="#777b70" roughness={0.85} />
+    </group>
+  ),
+  "clock-and-pond": function ClockAndPond() {
+    const part = useParts();
+    return (
+      <group>
+        <mesh geometry={part("plate-left")}><Paint color="#27478f" roughness={0.25} /></mesh>
+        <mesh geometry={part("plate-right")}><Paint color="#4b7c81" roughness={0.25} /></mesh>
+        <Plate x={5} src="/scene/tex/plate-flower.webp" /><Plate x={30} src="/scene/tex/plate-teal.webp" />
+      </group>
+    );
+  },
+  "say-it-back": () => (
+    <group>
+      <group position={[FRAME_SLIDE, 0, 0]}>
+        <Solid name="frame" color="#151517" roughness={0.45} />
+        <Moved by={FRAME_MOVE}><Card position={[218.76, 39.47, -44.6]} w={30.5} h={37.7} tilt={-0.2618} /></Moved>
+      </group>
+      <group position={slide(NIGHTSTAND, [189.85, 0, -27.9])}><FingerBox /></group>
+      <group position={slide(NIGHTSTAND, [161.2, 0, -21.1])}><Solid name="phone" color="#3c3e44" roughness={0.3} metalness={0.45} /></group>
+    </group>
+  ),
+  cassi: () => <Cassi />,
+  "video-installation": () => (
+    <group>
+      <OceanFloor position={[515.5, 1.04, 5.5]} w={135} d={93} />
+      <Projection src="/scene/tex/still-exist.jpg" index={0} w={92} h={52} position={[443, 36, 2.3]} rotation={[0, Math.PI / 2, 0]} />
+      <Projection src="/scene/tex/still-diseuse.jpg" index={0} w={92} h={52} position={[586.6, 36, 2.3]} rotation={[0, -Math.PI / 2, 0]} />
+    </group>
+  ),
+  "theyll-definitely-remember": () => (
+    <group>
+      <Solid name="film-screen" color="#101010" roughness={0.35} />
+      <Projection src="/scene/tex/still-theyll.jpg" index={0} w={110.7} h={58.7} position={[361.5, 41.6, -37.55]} />
+    </group>
+  ),
+  edu: () => (
+    <group>
+      <Surfaced name="breadboard-table" kind="wood" />
+      <Breadboards x={-165.5} y={27} z={83} />
+    </group>
+  ),
+};

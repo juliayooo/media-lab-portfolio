@@ -1,0 +1,57 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import ProjectCard from "@/components/ProjectCard";
+import { getLab, labHref, labProject, LABS } from "@/lib/labs";
+
+type Props = { params: Promise<{ lab: string }> };
+
+export const dynamicParams = false;
+export const generateStaticParams = () => LABS.map((l) => ({ lab: l.slug }));
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const lab = getLab((await params).lab);
+  return lab ? { title: lab.name, description: lab.lead } : {};
+}
+
+export default async function LabPage({ params }: Props) {
+  const lab = getLab((await params).lab);
+  if (!lab) notFound();
+  let n = 0;
+  return (
+    <div className="page lab-page">
+      <header className="page-head">
+        <span className="eyebrow mono">MIT Media Lab — {lab.name}</span>
+        <h1 className="display" style={{ fontSize: "var(--fs-display)" }}>{lab.name}</h1>
+        {lab.lead && <p className="lead">{lab.lead}</p>}
+      </header>
+
+      {lab.categories.map((c, ci) => {
+        const count = c.groups.reduce((s, g) => s + g.works.length, 0);
+        return (
+          <section key={c.title} className="lab-category" aria-labelledby={`cat-${ci}`}>
+            <div className="section-label mono">
+              <span id={`cat-${ci}`}>{String(ci + 1).padStart(2, "0")} — {c.title}</span>
+              <span className="muted">{count} {count === 1 ? "work" : "works"}</span>
+            </div>
+            {c.groups.map((g, gi) => (
+              <div key={gi} className="lab-group">
+                {g.title && (
+                  <div className="lab-group-head">
+                    <h2 className="display">{g.title}</h2>
+                    {g.intro && <div className="lab-group-intro">{g.intro.map((p, i) => <p key={i}>{p}</p>)}</div>}
+                  </div>
+                )}
+                <div className="cards">
+                  {g.works.map((slug) => {
+                    const i = n++;
+                    return <ProjectCard key={slug} p={labProject(lab, slug)} href={labHref(lab, slug)} index={i} priority={i < 2} />;
+                  })}
+                </div>
+              </div>
+            ))}
+          </section>
+        );
+      })}
+    </div>
+  );
+}
