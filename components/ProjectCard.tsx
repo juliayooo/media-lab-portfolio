@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import { href as defaultHref, type Project } from "@/lib/content";
-import ViewIn3D from "./ViewIn3D";
 
 export default function ProjectCard({ p, href, index, priority }: { p: Project; href?: string; index?: number; priority?: boolean }) {
   const to = href ?? defaultHref(p);
@@ -15,7 +14,6 @@ export default function ProjectCard({ p, href, index, priority }: { p: Project; 
           )}
         </Link>
         {index !== undefined && <span className="card-index mono">{String(index + 1).padStart(2, "0")}</span>}
-        <ViewIn3D slug={p.slug} title={p.title} className="card-3d mono" />
       </div>
       <Link href={to} className="card-link">
         <div className="card-meta mono">

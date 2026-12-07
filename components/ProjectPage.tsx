@@ -1,6 +1,11 @@
 import { type Project } from "@/lib/content";
 import ProjectBody, { introLinks } from "./ProjectBody";
-import ViewIn3D from "./ViewIn3D";
+import Image from "next/image";
+import { existsSync } from "node:fs";
+import path from "node:path";
+
+/** A still of the work's 3D model, if one was rendered into public/models. */
+const modelStill = (slug: string) => (existsSync(path.join(process.cwd(), "public/models", `${slug}.png`)) ? `/models/${slug}.png` : null);
 
 export default function ProjectPage({ p, note }: { p: Project; note?: { label: string; text: string[] } }) {
   const specs = [
@@ -10,6 +15,7 @@ export default function ProjectPage({ p, note }: { p: Project; note?: { label: s
   ].filter(([, v]) => v);
   const art = p.section === "art";
   const links = art ? introLinks(p.body) : [];
+  const still = modelStill(p.slug);
 
   return (
     <article className="page">
@@ -25,6 +31,13 @@ export default function ProjectPage({ p, note }: { p: Project; note?: { label: s
               </section>
             )}
           </div>
+          <div className="project-side">
+          {still && (
+            <figure className="model-still">
+              <Image src={still} alt={`3D model of ${p.title}`} width={1400} height={1232} sizes="(max-width: 800px) 100vw, 40vw" />
+              <figcaption className="mono muted">3D model</figcaption>
+            </figure>
+          )}
           <dl className="spec mono">
             {specs.map(([k, v]) => (
               <div key={k}><dt>{k}</dt><dd>{v}</dd></div>
@@ -32,8 +45,8 @@ export default function ProjectPage({ p, note }: { p: Project; note?: { label: s
             {links.length > 0 && (
               <div><dt>Links</dt><dd>{links.map((l) => <a key={l.url} href={l.url} target="_blank" rel="noreferrer" style={{ marginRight: "1rem" }}>{l.label} ↗</a>)}</dd></div>
             )}
-            <div><dt>Model</dt><dd><ViewIn3D slug={p.slug} title={p.title} label="View in 3D ↗" className="spec-3d" /></dd></div>
           </dl>
+          </div>
         </div>
       </header>
 

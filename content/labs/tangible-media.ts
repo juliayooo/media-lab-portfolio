@@ -16,6 +16,11 @@ const tangibleMedia: Lab = {
             "Working with these models beyond their intended functions, fragments of lineage, language, and history are translated, distorted, and reassembled, producing outputs that exist between recognition and imagination.",
             "The installation offers a glimpse into a world that is both collapsing and regenerating. Each sculpture holds an interaction with technology that is both intimate and foreign, a dichotomy essential to this world.",
           ],
+          photos: [
+            { src: "/media/halmoni-install-19.jpg", alt: "Halmoni installation: the full room with shoji screens, plates and the landline corner" },
+            { src: "/media/halmoni-install-1.jpg", alt: "Halmoni installation: ROCK AND LOG, the rug and cushions, and POLAROID on its table" },
+            { src: "/media/julia-install.4.JPG", alt: "Halmoni installation view" },
+          ],
           works: ["polaroid", "landline", "rock-and-log", "clock-and-pond"],
         },
         { works: ["say-it-back", "theyll-definitely-remember"] },

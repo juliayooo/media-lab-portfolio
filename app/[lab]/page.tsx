@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import Image from "next/image";
+import Lightbox from "@/components/Lightbox";
 import ProjectCard from "@/components/ProjectCard";
 import { getLab, labHref, labProject, LABS } from "@/lib/labs";
 
@@ -40,6 +42,15 @@ export default async function LabPage({ params }: Props) {
                     <h2 className="display">{g.title}</h2>
                     {g.intro && <div className="lab-group-intro">{g.intro.map((p, i) => <p key={i}>{p}</p>)}</div>}
                   </div>
+                )}
+                {g.photos && (
+                  <Lightbox>
+                    <div className="lab-photos c-zoom">
+                      {g.photos.map((ph, i) => (
+                        <Image key={ph.src} src={ph.src} alt={ph.alt} width={2400} height={1600} sizes="(max-width: 800px) 100vw, 50vw" data-full={ph.src} priority={i === 0} />
+                      ))}
+                    </div>
+                  </Lightbox>
                 )}
                 <div className="cards">
                   {g.works.map((slug) => {
