@@ -1,0 +1,23 @@
+node_modules/
+.next/
+out/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+.env*
+
+# Source material (kept locally, not deployed)
+cargo-export/media/
+cargo-export/raw/
+/*.mp4
+/*.stl
+/*.JPG
+/Screenshot*.png
+
+# Rhino source and local backups (kept locally, not deployed)
+/*.3dm
+/*.3dmbak
+backup-v1/
+/*.rhl
+__pycache__/

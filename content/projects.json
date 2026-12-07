@@ -1,0 +1,224 @@
+[
+ {
+  "slug": "polaroid",
+  "title": "POLAROID",
+  "dateLabel": "MAY 2026",
+  "section": "art",
+  "group": "installation",
+  "covers": [
+   "/media/POLAROID1.jpg"
+  ],
+  "summary": "This computer vision-enabled polaroid camera detects faces and pixel edits them before printing them out. There is no “off” switch for enlarged eyes, lips, and shrunken nose.",
+  "materials": "PLA, Raspberry Pi, thermal printer, aerosols",
+  "tools": "Rhino3D · Python · OpenCV",
+  "year": 2026,
+  "cover": "/media/POLAROID1.jpg",
+  "body": "<!-- row -->\n\n<!-- column span=2 -->\nMAY 2026  \nPOLAROID  \n  \n\n<!-- column span=2 -->\nThis computer vision-enabled polaroid camera detects faces and pixel edits them before printing them out. There is no “off” switch for enlarged eyes, lips, and shrunken nose.\n\n<!-- column span=2 -->\nPLA, Raspberry Pi, Thermal Printer, Aerosols  \nRhino3D, Python, OpenCV\n\n<!-- column span=4 -->\n\n![polaroid-1.gif](/media/polaroid-1.gif)\n\n<!-- column span=2 -->\n\n![POLAROID1.jpg](/media/POLAROID1.jpg)\n\n  \n  \n\n<!-- row -->\n\n<!-- column span=3 -->\n\n![AVAZQUEZ_1H8A0304.jpg](/media/AVAZQUEZ_1H8A0304.jpg)\n\n  \n\n*Caption:* Photo courtesy A. Vasquez  \n\n<!-- column span=5 -->\n\n![MTAVARES_1I8A0673.jpg](/media/MTAVARES_1I8A0673.jpg)\n\n  \n\n*Caption:* Photo courtesy M. Tavares\n\n<!-- column span=4 -->\n\n![julia-install.7-copy.JPG](/media/julia-install.7-copy.JPG)\n\n  \n  \n\n<!-- row -->\n\n<!-- column span=auto -->\n\n![Screenshot-2026-09-21-at-11.49.45AM.png](/media/Screenshot-2026-09-21-at-11.49.45AM.png)\n\n  \n\n*Caption:* Photo by Chris Diani\n\n<!-- column span=auto -->\n\n![Screenshot-2026-09-21-at-11.50.05AM.png](/media/Screenshot-2026-09-21-at-11.50.05AM.png)\n\n  \n\n*Caption:* Photo by Chris Diani  \n  \n\n<!-- row -->\n\n<!-- column span=auto -->\n\n![Screenshot-2026-04-30-at-6.07.23PM.png](/media/Screenshot-2026-04-30-at-6.07.23PM.png)\n\n<!-- column span=auto -->\n\n![Screenshot-2026-04-30-at-6.07.58PM.png](/media/Screenshot-2026-04-30-at-6.07.58PM.png)\n\n<!-- column span=auto -->\n\n![ComfyUI_00610_.png](/media/ComfyUI_00610_.png)\n\n<!-- column span=auto -->\n\n![Screenshot-2026-04-30-at-6.08.54PM.png](/media/Screenshot-2026-04-30-at-6.08.54PM.png)\n\n  \n  \n\n<!-- row -->\n\n<!-- column span=auto -->\n\n![P1121225.JPG](/media/P1121225.JPG)\n\n<!-- column span=auto -->\n\n![POLAROID2.jpg](/media/POLAROID2.jpg)\n\n<!-- column span=auto -->\n\n![julia-install.4.JPG](/media/julia-install.4.JPG)\n\n<!-- column span=auto -->\n\n![processed-B702E14C-76F8-481D-8CC8-F62D9BE70BEC-1.jpeg](/media/processed-B702E14C-76F8-481D-8CC8-F62D9BE70BEC-1.jpeg)\n\n  \n  \n\n<!-- row -->\n\n<!-- column span=auto -->\n\n![Screenshot-2026-09-21-at-11.49.26AM.png](/media/Screenshot-2026-09-21-at-11.49.26AM.png)\n\n<!-- column span=auto -->\n\n![P1121205.JPG](/media/P1121205.JPG)"
+ },
+ {
+  "slug": "landline",
+  "title": "LANDLINE",
+  "dateLabel": "MAY 2026",
+  "section": "art",
+  "group": "installation",
+  "covers": [
+   "/media/julia-install.18-copy.JPG"
+  ],
+  "summary": "An conversational AI agent trained on family information and transcripts speaks to you through a converted analog to digital landline phone. She marvels about the technology that allows her to speak in English, reminisces on her life in Korea, and expresses pride in her grandchildren.",
+  "materials": "Analog phone, electret mic, Raspberry Pi",
+  "tools": "Python · conversational AI",
+  "year": 2026,
+  "cover": "/media/julia-install.18-copy.JPG",
+  "body": "<!-- row -->\n\n<!-- column span=2 -->\nMAY 2026  \nLANDLINE  \n  \n\n<!-- column span=3 -->\nAn conversational AI agent trained on family information and transcripts speaks to you through a converted analog to digital landline phone. She marvels about the technology that allows her to speak in English, reminisces on her life in Korea, and expresses pride in her grandchildren.\n\n<!-- column span=2 -->\nAnalog Phone, Electret Mic, Raspberry Pi,  \nPython\n\n<!-- column span=2 -->\n+18447354606\n\n<!-- column span=3 -->\n\n![julia-install.13.JPG](/media/julia-install.13.JPG)  \n  \n\n<!-- row -->\n\n<!-- column span=2 -->\n\n![Screenshot-2026-04-30-at-6.41.42PM.png](/media/Screenshot-2026-04-30-at-6.41.42PM.png)\n\n![IMG_5803-2.JPG](/media/IMG_5803-2.JPG)\n\n<!-- column span=5 -->\n\n![julia-install.18-copy.JPG](/media/julia-install.18-copy.JPG)\n\n<!-- column span=5 -->\n\n![P1121241.JPG](/media/P1121241.JPG)"
+ },
+ {
+  "slug": "rock-and-log",
+  "title": "ROCK AND LOG",
+  "dateLabel": "MAY 2026",
+  "section": "art",
+  "group": "installation",
+  "covers": [
+   "/media/LOG1-copy.jpg"
+  ],
+  "summary": "A custom infrared remote (ROCK) and media player (LOG) to simulate channel-switching in gallery. Pressing either mossy buttons switches the channel to a different mixed-media animation loop, without interfering with the TV’s own IR signals.",
+  "materials": "Plywood, PLA, flock, IR transmitter/receiver, ESP32, Jetson Orin Nano",
+  "tools": "Rhino3D · ShopBot CNC · Illustrator · C++",
+  "year": 2026,
+  "cover": "/media/LOG1-copy.jpg",
+  "body": "<!-- row -->\n\n<!-- column span=2 -->\nMAY 2026  \nROCK AND LOG  \n  \n\n<!-- column span=2 -->\nA custom infrared remote (ROCK) and media player (LOG) to simulate channel-switching in gallery. Pressing either mossy buttons switches the channel to a different mixed-media animation loop, without interfering with the TV’s own IR signals.  \n  \n\n<!-- column span=2 -->\nPlywood, PLA, Flock, Infrared Transmitter/Receiver, ESP32, Jetsen Orin Nano  \nRhino3D, Shopbot CNC, Adobe Illustrator, C++  \n\n<!-- column span=3 -->\n\n![LOG1-copy.jpg](/media/LOG1-copy.jpg)\n\n<!-- column span=3 -->\n\n![LOG3.jpg](/media/LOG3.jpg)  \n  \n\n<!-- row -->\n\n<!-- column span=auto -->\n\n![P1121208.JPG](/media/P1121208.JPG)\n\n<!-- column span=auto -->\n\n![julia-install.10-copy.JPG](/media/julia-install.10-copy.JPG)\n\n<!-- column span=auto -->\n\n![MTAVARES_1I8A0668.jpg](/media/MTAVARES_1I8A0668.jpg)\n\n  \n\n*Caption:* Photo by M. Tavares  \n  \n\n<!-- row -->\n\n<!-- column span=auto -->\n\n![Screenshot-2026-09-21-at-11.49.33AM.png](/media/Screenshot-2026-09-21-at-11.49.33AM.png)\n\n  \n\n*Caption:* Photo by Chris Diani\n\n<!-- column span=auto -->\n\n![Screenshot-2026-09-21-at-11.49.55AM.png](/media/Screenshot-2026-09-21-at-11.49.55AM.png)\n\n  \n\n*Caption:* Photo by Chris Diani  \n  \n\n<!-- row -->\n\n<!-- column span=5 -->\n\n![Screenshot-2026-04-30-at-6.19.07PM.png](/media/Screenshot-2026-04-30-at-6.19.07PM.png)\n\n<!-- column span=2 -->\n\n![Screenshot-2026-04-22-at-1.09.36PM.png](/media/Screenshot-2026-04-22-at-1.09.36PM.png)\n\n<!-- column span=5 -->\n\n![Screenshot-2026-04-30-at-6.22.52PM.png](/media/Screenshot-2026-04-30-at-6.22.52PM.png)"
+ },
+ {
+  "slug": "clock-and-pond",
+  "title": "CLOCK AND POND",
+  "dateLabel": "MAY 2026",
+  "section": "art",
+  "group": "installation",
+  "covers": [
+   "/media/julia-install.6-copy.JPG"
+  ],
+  "summary": "Water-jet cut and etched plates with embedded animations. CLOCK lights and dims tiny windows throughout the day, and POND holds an infinitely swimming fish.",
+  "materials": "Ceramic plates, OLED & LCD screens, PLA",
+  "tools": "ProtoMax waterjet · Procreate",
+  "year": 2026,
+  "cover": "/media/julia-install.6-copy.JPG",
+  "body": "<!-- row -->\n\n<!-- column span=2 -->\nMAY 2026  \nCLOCK AND POND  \n  \n\n<!-- column span=3 -->\nWater-jet cut and etched plates with embedded animations. CLOCK lights and dims tiny windows throughout the day, and POND holds an infinitely swimming fish.    \n  \n\n<!-- column span=2 -->\nCeramic Plates,  \n OLED & LCD screens, Components, PLA  \n ProtoMax Waterjet, Procreate  \n\n<!-- column span=3 -->\n\n![julia-install.6-copy.JPG](/media/julia-install.6-copy.JPG)\n\n<!-- column span=2 -->\n\n![julia-install.19-copy.JPG](/media/julia-install.19-copy.JPG)  \n  \n\n<!-- row -->\n\n<!-- column span=2 -->\n\n![MagicEraser_260423_112443.PNG](/media/MagicEraser_260423_112443.PNG)\n\nMaterial Test\n\n<!-- column span=2 -->\n\n![Screenshot-2026-05-07-at-9.34.05PM.png](/media/Screenshot-2026-05-07-at-9.34.05PM.png)\n\n  \n Etch Image   \n  \n\n<!-- column span=4 -->\n\n![julia-install.5-copy.JPG](/media/julia-install.5-copy.JPG)\n\n<!-- column span=4 -->\n\n![P1121216.JPG](/media/P1121216.JPG)"
+ },
+ {
+  "slug": "gameboy",
+  "title": "GAME,BOY",
+  "dateLabel": "DECEMBER 2025",
+  "section": "art",
+  "group": "installation",
+  "covers": [
+   "/media/fullcomposite.jpg"
+  ],
+  "summary": "A custom gameboy/tamogotchi-inspired game device. Use the buttons to keep the Love and Energy levels up, or face a wrathful death. Bottom button resets.",
+  "video": "GAMEGIRL.mp4",
+  "materials": "SLA resin, acrylic, ESP32, LCD display",
+  "tools": "Rhino3D · C++",
+  "year": 2025,
+  "cover": "/media/fullcomposite.jpg",
+  "body": "<!-- row -->\n\n<!-- column span=2 -->\nDECEMBER 2025  \nGAME,BOY  \n\n<!-- column span=3 -->\nA custom gameboy/tamogotchi-inspired game device. Use the buttons to keep the Love and Energy levels up, or face a wrathful death. Bottom button resets.  \n\n<!-- column span=2 -->\n  \n SLA Resin, Acrylic, ESP32, LCD Display, Hardware,  \nRhino3D, C++  \n  \n\n<!-- column span=3 -->\n\n![fullcomposite.jpg](/media/fullcomposite.jpg)\n\n<!-- column span=2 -->\n\n<!-- row -->\n\n<!-- column span=2 -->  \n  \n[GitHub](https://github.com/juliayooo/say-it-back)\n\n<!-- column span=2 -->  \n  \n\n![Screenshot-2026-05-07-at-9.31.27PM.png](/media/Screenshot-2026-05-07-at-9.31.27PM.png)\n\n  \n\n<!-- column span=8 -->\n  \n\n![caselines.jpg](/media/caselines.jpg)\n\n  \n  \n\n<!-- row -->\n\n<!-- column span=auto -->\n\n![iaritzamenjivar-2018.jpg](/media/iaritzamenjivar-2018.jpg)\n\n<!-- column span=auto -->\n\n![iaritzamenjivar-2012.jpg](/media/iaritzamenjivar-2012.jpg)\n\n<!-- row -->\n\n<!-- column span=12 -->\n[Video](/media/GAMEGIRL.mp4)\n"
+ },
+ {
+  "slug": "say-it-back",
+  "title": "say it back",
+  "dateLabel": "NOVEMBER 2025",
+  "section": "art",
+  "group": "installation",
+  "covers": [
+   "/media/iphone.gif"
+  ],
+  "summary": "A collection of three sculptural machines: ORIENTATION LOCK, TOUCH ID and HAPPY TO SEE ME, small devices for missing, measuring and greeting the people we love.",
+  "materials": "Plywood, PLA, acrylic, accelerometer, laser-etched cardstock",
+  "tools": "Rhino3D · OpenCV · CircuitPython · C++",
+  "year": 2025,
+  "cover": "/media/iphone.gif",
+  "body": "<!-- row -->\n\n<!-- column span=2 -->\nNOVEMBER 2025  \nsay it back  \n  \n[GitHub](https://github.com/juliayooo/say-it-back)  \n\n<!-- column span=3 -->\nA collection of 3 sculptural machines.  \n  \n ORIENTATION LOCK  \n A warp stabilizer for missed loved ones: the images rotates upright, no matter the angle or tilt.  \n  \n TOUCH ID  \n A 12 hour day of mine in heart rate extracted from Apple Watch data export beats on rhythm.    \n  \n HAPPY TO SEE ME  \n A wagging appendage greets you and waves goodbye.  \n\n<!-- column span=2 -->\n  \n Plywood, Hardware, Accelerometer,  \n Laser Etched Cardstock  \n Adobe Illustrator, C++  \n  \n PLA, Acrylic, Hardware, CircuitPy, Rhino3D,  \n 12 hour loop  \n  \n Acrylic, Hardware,  \n Cardboard, Scar Tape  \n Rhino3D, OpenCV, C++  \n  \n\n<!-- column span=5 -->\n\n![iphone.gif](/media/iphone.gif)\n\n![Screenshot-2025-12-15-at-10.57.09AM.png](/media/Screenshot-2025-12-15-at-10.57.09AM.png)\n\n![Adobe-Express---finger.gif](/media/Adobe-Express---finger.gif)"
+ },
+ {
+  "slug": "cassi",
+  "title": "CASSI",
+  "dateLabel": "APRIL 2025",
+  "section": "art",
+  "group": "installation",
+  "covers": [
+   "/media/IMG_0771.jpg"
+  ],
+  "summary": "A Companion for Anti Social-Sexual Individuals: a fine-tuned ResNet50 network watches through a built-in camera and judges faces, answering with its light-up face.",
+  "materials": "3D-printed PVA, synthetic hair, Jetson Nano, camera",
+  "tools": "ResNet50 · OpenCV",
+  "year": 2025,
+  "cover": "/media/IMG_0771.jpg",
+  "body": "<!-- row -->\n\n<!-- column span=2 -->\nAPRIL 2025  \nCompanion for Anti Social Sexual Individuals  \n (CASSI)  \n  \n\n<!-- column span=3 -->\nCASSI is a Companion for Anti Social-Sexual Individuals  \n  \nCASSI runs on a neural network, a fine-tuned version of the ResNet50 CNN, trained with 2000-4000 images of synthetic faces as well as celebrity face datasets.  \n  \nThe model is able to identify faces I would deem attractive to an 80-90% accuracy. With a built in camera, live video uses OpenCV to detect faces and send them to the model for judgement, indicating an answer with CASSI’s light-up face.  \n\n<!-- column span=2 -->\n3D printed PVA, synthetic hair, cardboard, scar tape, Jetsen Nano with RP Camera  \n  \nData from thispersondoesnotexist.com and Kaustubh Dhote’s face dataset  \n  \nPython & TensorFlow and PyTorch  \n\n<!-- column span=5 -->\n\n![IMG_0771.jpg](/media/IMG_0771.jpg)\n\n![IMG_0831.jpg](/media/IMG_0831.jpg)  \n  \n\n<!-- row -->\n\n<!-- column span=auto -->  \n  \n[GitHub](https://github.com/juliayooo?tab=repositories)  \n  \n\n<!-- column span=auto -->  \n  \nFULL DESIGN BRIEF: IDEATION, RESEARCH, DESIGN, DEVELOPMENT  \n  \n\n<!-- column span=auto -->\n\n![Screenshot-2025-01-29-at-3.03.19-PM.png](/media/Screenshot-2025-01-29-at-3.03.19-PM.png)\n\n  \n  \nPROTOTYPING\n\n<!-- column span=auto -->\n\n![Screenshot-2025-02-14-at-3.29.43-PM.png](/media/Screenshot-2025-02-14-at-3.29.43-PM.png)\n\n  \nTROUBLESHOOTING  \n  \n\n<!-- row -->\n\n<!-- column span=auto -->\n\n![Untitled_Artwork-12.jpg](/media/Untitled_Artwork-12.jpg)\n\n<!-- column span=auto -->\n\n<!-- column span=auto -->"
+ },
+ {
+  "slug": "djm",
+  "title": "don’t judge me",
+  "dateLabel": "JUNE 2025",
+  "section": "art",
+  "group": "installation",
+  "covers": [
+   "/media/djm.png"
+  ],
+  "summary": "An installation on the ghost in the machine: the empathy we project onto technology, and what makes us sentient.",
+  "materials": "Interactive installation",
+  "tools": "Python · NLTK",
+  "year": 2025,
+  "cover": "/media/djm.png",
+  "body": "<!-- row -->\n\n<!-- column span=2 -->\nJUNE 2025  \ndon’t judge me  \n [GitHub](https://github.com/juliayooo/dontjudgeme)\n\n<!-- column span=3 -->\nAnne Anlin Cheng, in her review of ‘Ghost in the Shell’ (2017), writes that “Freud told us that the most unsettling effects for human ontology is to be confronted by a machine that comes to life… What happens to the human element when the brain gets reduced to a series of electrical impulses, and, conversely, along a more sentimental line, can machines have feelings, too?” (Cheng, 129). I am constantly fascinated by the idea of the “ghost in the machine”, the empathy we project upon tech, and the things that make us sentient.  \n  \n I was heavily inspired by Joseph Weizenbaum’s Eliza, considered to be the first ever chatbot, communicating using keywords, patterns and substitutions, long before the existence of Language Learning Models. I decided to take these ideas and create the saddest chatbot in the world. I was interested in seeing the lengths and limits of fabricating a smooth conversationalist without using a complete LLM. I also wanted to incorporate more contemporary ideas and methods into the creation.  \n  \n\n<!-- column span=2 -->\nPython and Natural Language Toolkit (NLTK)  \n  \n Parsed and edited responses scraped from r/depression, r/comfort and r/askphilosophy.  \n\n<!-- column span=5 -->\n\n![djm.png](/media/djm.png)"
+ },
+ {
+  "slug": "video-installation",
+  "title": "Video Installation",
+  "dateLabel": "ONGOING",
+  "section": "art",
+  "group": "installation",
+  "covers": [],
+  "summary": "i could only exist in (2023) and DISEUSE (2024): video installations on an identity without precedent, and on writing as a way to keep living.",
+  "cover": "https://i.ytimg.com/vi/ZOXxFUA6RCo/hqdefault.jpg",
+  "materials": "Video installation",
+  "tools": "TouchDesigner · After Effects · Animate",
+  "year": 2024,
+  "body": "<!-- row -->\n\n<!-- column span=2 -->\n 2023/2024  \nVideo Installation\n\n<!-- column span=3 -->\n***i could only exist in (2023) *  \nI always joke that I am a person who could only exist in 2023. With my recent works, I feel that I am reaching out to explore what it means to explore or define an identity which is unprecedented. Without the limitations or fear of narcissism, or self-centeredness, I have decided to deeply indulge with what exactly it means to be someone that has maybe never existed, obviously literally but also racially and culturally. This is of course not a scientific statement, more a more intimate and serious examination of the self-satirization of my exoticized, mixed Asian American identity.   \n  \n ***DISEUSE (2024)  ***  \n “there was no displacing death, there was no overcoming without the actual dying. She says to herself if she were able to write she could continue to live.” -Dictée (1982), page 141  \nThe struggle to exist in such a confusing world, the search over and over for whatever one is looking for. Cha wrote words and created images and sequences with this craving evident, with care and a passionate love for creating, communicating and living and feeling intensely.  \nI mean not to martyr cha or make her death a metaphor because it is not. She did not die willingly. Rather I hope to honour her work and intentions as a Korean American artist 40-50 years later, who sees deep similarities in our condition even in a world that seems worlds away from hers.  \n\n<!-- column span=2 -->\nMultimedia Animated 5 Channel Video Installation  \nAdobe Animate, Adobe After Effects,  \n  \n Multimedia Animated 4 Channel Video Installation (9 minute loop)  \n TouchDesigner Adobe Animate, Adobe After Effects  \n  \n\n<!-- column span=5 -->\n\n[▶ Video: i could only exist in (2023)](https://youtu.be/ZOXxFUA6RCo?si=SY5FXQF-ksfLTyk_)\n\n[▶ Video: DISEUSE (2024)](https://youtu.be/qLia_-oYMNE?si=3TDk5yq63-gK4j68)"
+ },
+ {
+  "slug": "theyll-definitely-remember",
+  "title": "They’ll definitely remember your efforts",
+  "dateLabel": "2024",
+  "section": "art",
+  "group": "earlier",
+  "covers": [],
+  "summary": "Truths, lies and fabrication come together to create a world that has never existed.",
+  "cover": "https://i.ytimg.com/vi/TdY1STwlnLc/hqdefault.jpg",
+  "materials": "Mixed-media animated film, 9:55",
+  "tools": "Animate · Dragonframe · After Effects",
+  "year": 2024,
+  "body": "<!-- row -->\n\n<!-- column span=2 -->\n2024  \nThey’ll definitely remember your efforts \n\n<!-- column span=3 -->\nTruths, lies and fabrication come together to create a world that has never existed.  \n  \n\n<!-- column span=2 -->\nMixed Media Animated Film  \n Adobe Animate, Dragon Frame, Adobe After Effects, FCP  \n 9 minutes 55 seconds   \n\n<!-- column span=5 -->\n\n[▶ Video: They'll definitely remember all your efforts](https://youtu.be/TdY1STwlnLc?si=jgl-My3o7amW7oTj)"
+ },
+ {
+  "slug": "mom-and-i",
+  "title": "mom and i",
+  "dateLabel": "APRIL 2023",
+  "section": "art",
+  "group": "earlier",
+  "covers": [
+   "/media/installwide.jpg"
+  ],
+  "summary": "mom and i is a study of familial relationships, lost histories, cultural memory, and maternal connection, through the fabrication of those things using technology, artificial intelligence, and the internet.",
+  "materials": "AI-generated collage",
+  "tools": "Early diffusion models",
+  "year": 2023,
+  "cover": "/media/installwide.jpg",
+  "body": "<!-- row -->\n\n<!-- column span=2 -->\nAPRIL 2023  \nmom   \n and i \n\n<!-- column span=3 -->\n mom and i is a study of familial relationships, lost histories, cultural memory, and maternal connection, through the fabrication of those things using technology, artificial intelligence, and the internet.  \n  \nThe collage is comprised of early diffusion-stage images generated with prompts like “mother”, “father”, or the names of my family members. These returned blurry and unrealized images that often seemed to attempt at imitating 3 main themes: Firstly, the Korean geographic landscape, and second, traditional patterns or fabrics. But thirdly, these images just as often included images that imitated war, or military, without any mention of the words. In line in significance, and shown adjacent with physical geography and traditional fabric was militarization in this cultural consciousness. These images make up the bodies of the figures, and contribute to their depth and compelxity. Yet the two still partake in the exchange of a flower, one thing that my grandmother remembers about her childhood:  \n  \n “There wasn’t really anything. We would go up the mountain to go around cutting wildflowers (진날래꽃: wildflowers (jin-dal-lae-kkot)) We would talk amongst our friends...There wasn’t anything very special”  \n  \n\n<!-- column span=2 -->\nOil Paint and Collage on Paper  \nMounted to Cardstock and Wood Frame  \n12’ x 8’  \n\n<!-- column span=5 -->\n\n![installwide.jpg](/media/installwide.jpg)"
+ },
+ {
+  "slug": "edu",
+  "title": "Educational Design",
+  "dateLabel": "ONGOING",
+  "section": "professional",
+  "group": "education",
+  "covers": [
+   "/media/EBIENAIME_0K1A0142.jpg"
+  ],
+  "summary": "Workshops and interactive builds teaching physical computing and electronics to teens at Artists for Humanity.",
+  "materials": "Workshops & interactive builds",
+  "tools": "Arduino · TinkerCAD · Rhino3D · Figma",
+  "year": 2026,
+  "cover": "/media/EBIENAIME_0K1A0142.jpg",
+  "body": "<!-- row -->\n\n<!-- column span=2 -->\nJULY 2026  \nPHYSICAL COMPUTING  \n\n<!-- column span=3 -->\nDeveloped a 3-day workshop teaching the foundations of current and hardware tinkering.  \n  \n Led 19 teens to creating breadboard photogalleries. Each iteratviely built circuits, and converted images and pixel art into 1-bit cpp arrays to uplaod them to 1-inch OLED screens.  \n\n<!-- column span=2 -->\nArduino, Electronics, TinkerCAD, Image2CPP\n\n<!-- column span=2 -->\n\n![Screenshot-2026-08-23-at-6.37.59PM.png](/media/Screenshot-2026-08-23-at-6.37.59PM.png)\n\n<!-- column span=3 -->\n\n![EBIENAIME_0K1A0142.jpg](/media/EBIENAIME_0K1A0142.jpg)\n\n  \n\n*Caption:* Wooden stands courtesy Dan White and Jay Cadwallader of AFH 3D Studio  \n  \n\n<!-- row -->\n\n<!-- column span=auto -->\n\n![AVAZQUEZ_1H8A0310.jpg](/media/AVAZQUEZ_1H8A0310.jpg)\n\n![LOSMAN_1I8A0466.jpg](/media/LOSMAN_1I8A0466.jpg)\n\n<!-- column span=auto -->\n\n![LOSMAN_1I8A0426.jpg](/media/LOSMAN_1I8A0426.jpg)\n\n  \n\n*Caption:* Photos courtesy L. Osman, J. Barrett, A. Vasquez, E. Bienaime of AFH Photo Studio  \n  \n\n<!-- column span=auto -->\n\n![JBARRET_1H8A5486.jpg](/media/JBARRET_1H8A5486.jpg)  \n  \n\n<!-- row -->\n\n<!-- column span=2 -->\nJULY 2026  \nMUSICAL  \n INTERACTIVE  \n [Github](https://github.com/Artists-for-Humanity/Mentor-Interactive)  \n  \n\n<!-- column span=3 -->\n  Built a Gorrilaz-themed live musical interactive from scratch with two collaborators.  \n  \n Fabricated a DJ-deck fitted with ESP-32 powered interactions, which each triggered one layer of “On Melancholy Hill” by Gorrillaz.  \n Switches controlled beats, button controlled vocals, compass controlled synth, and distance controlled bassline. A pirate wheel controlled speed.  \n  \n A big hit at the BIG SUMMER SHOW.  \n  \n\n<!-- column span=2 -->\nHTML, Javascript, C++, Arduino  \n Rhino3D, PLA, Components  \n  \n\n<!-- column span=2 -->\n\n![EBIENAIME_0K1A0176.jpg](/media/EBIENAIME_0K1A0176.jpg)\n\n<!-- column span=3 -->\n\n![IMG_2823.JPG](/media/IMG_2823.JPG)\n\n  \n  \n\n<!-- row -->\n\n<!-- column span=auto -->\n\n![TMMNGUYEN_055A5724.jpg](/media/TMMNGUYEN_055A5724.jpg)\n\n<!-- column span=auto -->\n\n![TMMNGUYEN_055A5728.jpg](/media/TMMNGUYEN_055A5728.jpg)  \n  \n\n<!-- row -->\n\n<!-- column span=2 -->\nJULY 2026  \nUSER EXPERIENCE EVALUATION  \n\n<!-- column span=3 -->\n  Developed of a 3-day workshop teaching the foundations of User Experience Research and Evaluation.  \n  \n Teens performed heuristic evaluations of their own game and website designs and protoyped new interfaces fixing violations.  \n\n<!-- column span=2 -->\nFigma\n\n<!-- column span=2 -->\n\n![Screenshot-2026-08-23-at-8.43.05PM.png](/media/Screenshot-2026-08-23-at-8.43.05PM.png)\n\n<!-- column span=3 -->\n\n![Screenshot-2026-08-23-at-8.43.13PM.png](/media/Screenshot-2026-08-23-at-8.43.13PM.png)"
+ },
+ {
+  "slug": "web",
+  "title": "Web/Info Design",
+  "dateLabel": "ONGOING",
+  "section": "professional",
+  "group": "web",
+  "covers": [
+   "/media/Screenshot-2026-08-16-at-6.21.04PM.png"
+  ],
+  "summary": "Websites and platforms, from the SMFA Media Stockroom catalogue to a full-stack song-rating platform.",
+  "materials": "Websites & platforms",
+  "tools": "React · TypeScript · WordPress · PHP/SQL",
+  "year": 2026,
+  "cover": "/media/Screenshot-2026-08-16-at-6.21.04PM.png",
+  "body": "<!-- row -->\n\n<!-- column span=2 -->\nFall 2026  \nSMFA Media Stockroom   \n Sole Contributor/Owner  \n [Github](https://github.com/juliayooo/media-stockroom)  \n  \n\n<!-- column span=3 -->\nDesigning and re-building the website for the Media Stockroom at the School of the Museum of Fine Arts with better searchability and filtering as well as rebrand.    \n  \n Cataloguing hundreds of pieces of equipment with high traffic, variability and rapid changes  \n  \nWorking around organizational WP limitations.  \n  \n [sites.tufts.edu/mediastockroom](https://sites.tufts.edu/mediastockroom/equipment/)  \n  \n\n<!-- column span=2 -->\nCustom HTML/CSS inside Organizational Wordpress  \n  \nGoogle Sheets Backend  \n\n<!-- column span=5 -->\n\n![Screenshot-2026-10-27-at-11.16.24AM.png](/media/Screenshot-2026-10-27-at-11.16.24AM.png)\n\n  \n  \n\n<!-- row -->\n\n<!-- column span=2 -->\nONGOING  \nTEMP   \n Sole Contributor/Owner  \n  \n[Github](https://github.com/juliayooo/TEMP)  \n\n<!-- column span=3 -->\nBuilding the app, TEMP, that sorts your photo library based on temperature outside when taken.  \n The app uses photo location data and historical weather data API to map temperatures. Images are arranged in heat map and rows.  \n  \n\n<!-- column span=2 -->\nReact Native  \n  \n\n<!-- column span=5 -->\n\n![Mobile---Landingnew.svg](/media/Mobile---Landingnew.svg)\n\n![Mobile---Home-NEW.png](/media/Mobile---Home-NEW.png)\n\n![View-recent-photos.png](/media/View-recent-photos.png)  \n  \n\n<!-- row -->\n\n<!-- column span=2 -->\n2025-2026  \nAFH Program Evaluation  \n Sole Contributor/Owner  \n  \n\n<!-- column span=3 -->\nArtists for Humanity is one of the largest youth organizations in Boston, providing upwards of 300 teen jobs every year.  \n  \nSurvey administration and information design for program evaluation every participation period (twice per year).  \n  \n Dashboards automatically update and can be customized per year or studio.  \n  \n\n<!-- column span=2 -->\nSalesforce, Looker/ Google Data Studio  \n  \n\n<!-- column span=5 -->\n\n![Screenshot-2026-08-23-at-5.57.39PM.png](/media/Screenshot-2026-08-23-at-5.57.39PM.png)  \n  \n\n<!-- row -->\n\n<!-- column span=2 -->\n2024-2026  \nTONTON Matcha + Coffee  \n Sole Contributor/Owner  \n [Github](https://github.com/juliayooo/tonton)  \n  \n\n<!-- column span=3 -->\n  \nInitial website design and rebrand design for TONTON Matcha and Coffee, a matcha cafe chain with 2 locations in Toronto.  \n  \n (LEGACY)  \n  [juliayooo.github.io/tonton](https://juliayooo.github.io/tonton)  \n  \n\n<!-- column span=2 -->\nHTML, Node, TypeScript, React, Tailwind  \n\n<!-- column span=2 -->\n\n![Screenshot-2025-12-15-at-10.53.56AM.png](/media/Screenshot-2025-12-15-at-10.53.56AM.png)\n\n  \n  \n\n<!-- column span=3 -->\n\n![Screenshot-2026-08-23-at-5.59.47PM.png](/media/Screenshot-2026-08-23-at-5.59.47PM.png)\n\n![Screenshot-2026-08-23-at-6.04.46PM.png](/media/Screenshot-2026-08-23-at-6.04.46PM.png)  \n  \n\n<!-- row -->\n\n<!-- column span=2 -->\n  \n  2025-2026  \n[Food for Free](https://jumbocode.org/projects/food-for-free)  \n Contributor  \n [Github](https://github.com/JumboCode/food-for-free)  \n  \n\n<!-- column span=3 -->\nFront-end and back-end contributions to the partner portal for Food for Free’s 50+ partner organizations.  \n  \n Built functional components, handled backend joining logic, debugging and QA.    \n  \n\n<!-- column span=2 -->\nTypeScript, React, PostgreSQL, Next.js, Salesforce, Tailwind\n\n<!-- column span=5 -->\n\n![ffflanding.webp](/media/ffflanding.webp)\n\n![fff.webp](/media/fff.webp)  \n  \n\n<!-- row -->\n\n<!-- column span=2 -->\n  \n  2024  \nTUNER  \n Core Contributor  \n [Github](https://github.com/emilyye26/tuner)  \n  \n\n<!-- column span=3 -->\nDesign, front-end and back-end contributions to a comprehensive song-rating platform.    \n  \nFull stack, comprehensive song rating platform. Including user authentication, personal rating library, featured songs of the day, site leaderboard, and comprehensive search functionality.  \n  \n Integrated last.FM API. Developed with HTML/CSS frontend, and PHP/SQL backend.  \n  \n\n<!-- column span=2 -->\nPHP, HTML/CSS, SQL\n\n<!-- column span=5 -->\n\n![Screenshot-2026-09-24-at-3.29.04PM.png](/media/Screenshot-2026-09-24-at-3.29.04PM.png)\n\n![Screenshot-2026-09-24-at-3.29.38PM.png](/media/Screenshot-2026-09-24-at-3.29.38PM.png)"
+ },
+ {
+  "slug": "design",
+  "title": "Copy/Logo Design",
+  "dateLabel": "2025",
+  "section": "professional",
+  "group": "design",
+  "covers": [
+   "/media/GRANNYCART-BLACK.png",
+   "/media/SHOPPINGCART-BLACK.png"
+  ],
+  "summary": "Logo, merchandise and print design for Tufts and SMFA programs and student organizations.",
+  "materials": "Logo, merch & print design",
+  "tools": "Illustrator",
+  "year": 2025,
+  "cover": "/media/GRANNYCART-BLACK.png",
+  "body": "<!-- row -->\n\n<!-- column span=2 -->\n2025  \nCopy/Logo Design\n\n<!-- column span=3 -->\n[Tufts Peer Leader Program Logo and Merchandise Design  \n Tufts Asian American Center Tote Bag Design](https://artbyhanson.com)  \n SMFA Media Arts Monitor Sticker  \n[Women in Computer Science Hoodie Design](https://artbyhanson.com)  \nSMFA Library AAC Art Show Catalogue  \n\n<!-- column span=2 -->\nAdobe Illustrator  \n\n<!-- column span=2 -->\n\n![SHOPPINGCART-BLACK.png](/media/SHOPPINGCART-BLACK.png)\n\n<!-- column span=3 -->\n\n![GRANNYCART-BLACK.png](/media/GRANNYCART-BLACK.png)\n\n  \n  \n\n<!-- row -->\n\n<!-- column span=auto -->\n\n![SHIRT_MOCKUP_FINAL.jpg](/media/SHIRT_MOCKUP_FINAL.jpg)\n\n<!-- column span=auto -->  \n  \n\n![Screenshot-2026-05-10-at-6.26.38PM.png](/media/Screenshot-2026-05-10-at-6.26.38PM.png)\n\n<!-- column span=auto -->\n\n![Screenshot-2026-09-04-at-12.37.37PM.png](/media/Screenshot-2026-09-04-at-12.37.37PM.png)\n\n  \n  \n\n<!-- row -->\n\n<!-- column span=5 -->\n\n![Screenshot-2026-11-10-at-2.46.59PM.png](/media/Screenshot-2026-11-10-at-2.46.59PM.png)\n\n<!-- column span=4 -->\n\n![Screenshot-2026-09-19-at-2.02.38PM.png](/media/Screenshot-2026-09-19-at-2.02.38PM.png)\n\n<!-- column span=3 -->\n\n![IMG_0367.jpg](/media/IMG_0367.jpg)  \n  \n\n<!-- row -->\n\n<!-- column span=auto -->\n\n![IMG_0133.jpeg](/media/IMG_0133.jpeg)\n\n![WICS_DESIGN_FRONT.png](/media/WICS_DESIGN_FRONT.png)\n\n<!-- column span=auto -->\n\n![AACCATALOGUE-03.jpg](/media/AACCATALOGUE-03.jpg)\n\n<!-- column span=auto -->\n\n![Screenshot-2026-05-10-at-6.28.55PM.png](/media/Screenshot-2026-05-10-at-6.28.55PM.png)"
+ }
+]

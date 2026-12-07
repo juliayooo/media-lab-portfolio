@@ -1,0 +1,1646 @@
+[
+ {
+  "id": "C2244050512",
+  "title": "Header — desktop",
+  "slug": "header---desktop",
+  "url": "https://juliayoo.com/header---desktop",
+  "pinned": true,
+  "pin_options": {
+   "screen_visibility": "desktop",
+   "position": "top",
+   "overlay": true,
+   "fixed": false,
+   "adjust": true
+  },
+  "overlay": false,
+  "thumbnail": "../media/POLAROID1.jpg",
+  "media": [
+   {
+    "hash": "V2916198470412387163460618958250",
+    "type": "image",
+    "file": "POLAROID1.jpg",
+    "width": 4629,
+    "height": 3901
+   },
+   {
+    "hash": "K2930848359577972983604493694378",
+    "type": "image",
+    "file": "P1121210.JPG",
+    "width": 5776,
+    "height": 4336
+   },
+   {
+    "hash": "C2930848658230759536962134357418",
+    "type": "image",
+    "file": "P1121198.JPG",
+    "width": 5776,
+    "height": 4336
+   },
+   {
+    "hash": "M3223716001645204943732914533802",
+    "type": "video",
+    "file": "spinning-2frames.mp4",
+    "width": 1920,
+    "height": 1080
+   }
+  ],
+  "used_media_files": [
+   "POLAROID1.jpg",
+   "P1121210.JPG",
+   "P1121198.JPG",
+   "spinning-2frames.mp4"
+  ]
+ },
+ {
+  "id": "I0783996917",
+  "title": "Header — mobile",
+  "slug": "header---mobile",
+  "url": "https://juliayoo.com/header-—-mobile",
+  "pinned": true,
+  "pin_options": {
+   "screen_visibility": "mobile",
+   "position": "top",
+   "overlay": true,
+   "fixed": false,
+   "adjust": true
+  },
+  "overlay": false,
+  "thumbnail": null,
+  "media": [],
+  "used_media_files": []
+ },
+ {
+  "id": "P3894460573",
+  "title": "Footer",
+  "slug": "footer",
+  "url": "https://juliayoo.com/footer",
+  "pinned": true,
+  "pin_options": {
+   "screen_visibility": "all",
+   "position": "bottom",
+   "overlay": true,
+   "fixed": false,
+   "adjust": true
+  },
+  "overlay": false,
+  "thumbnail": null,
+  "media": [],
+  "used_media_files": []
+ },
+ {
+  "id": "R0595725397",
+  "title": "CASSI",
+  "slug": "cassi",
+  "url": "https://juliayoo.com/cassi",
+  "pinned": false,
+  "pin_options": null,
+  "overlay": false,
+  "thumbnail": "../media/vertical.png",
+  "media": [
+   {
+    "hash": "A2588247578204823136466257772839",
+    "type": "image",
+    "file": "vertical.png",
+    "width": 2000,
+    "height": 3000
+   },
+   {
+    "hash": "T2667573830524383291309302232490",
+    "type": "image",
+    "file": "IMG_0771.jpg",
+    "width": 2500,
+    "height": 1667
+   },
+   {
+    "hash": "N2667574342089489943422587647402",
+    "type": "image",
+    "file": "IMG_0831.jpg",
+    "width": 2500,
+    "height": 1667
+   },
+   {
+    "hash": "U2731506480337374456427487442346",
+    "type": "image",
+    "file": "Screenshot-2026-01-05-at-2.57.42PM.png",
+    "width": 2202,
+    "height": 1382
+   },
+   {
+    "hash": "U2731516180041236782531337270698",
+    "type": "image",
+    "file": "IMG_1073.jpg",
+    "width": 576,
+    "height": 646
+   },
+   {
+    "hash": "K2731518312411064727060665873834",
+    "type": "image",
+    "file": "IMG_2329.jpg",
+    "width": 1052,
+    "height": 1484
+   },
+   {
+    "hash": "P2731520170496255039602671498666",
+    "type": "image",
+    "file": "IMG_0245.JPG",
+    "width": 770,
+    "height": 734
+   },
+   {
+    "hash": "B2731547404734249886247100364202",
+    "type": "image",
+    "file": "NNnotes.jpeg",
+    "width": 1011,
+    "height": 2055
+   },
+   {
+    "hash": "Z2731547470681359949758747391402",
+    "type": "image",
+    "file": "LBplanning.jpeg",
+    "width": 1900,
+    "height": 1314
+   },
+   {
+    "hash": "U2731551421678792633165350712746",
+    "type": "image",
+    "file": "Screenshot-2025-01-29-at-3.03.19-PM.png",
+    "width": 864,
+    "height": 538
+   },
+   {
+    "hash": "R2731551421660345889091641161130",
+    "type": "image",
+    "file": "Screenshot-2025-01-23-at-3.55.06-PM.png",
+    "width": 864,
+    "height": 730
+   },
+   {
+    "hash": "Z2731551421697239377239060264362",
+    "type": "image",
+    "file": "Screenshot-2025-02-14-at-3.29.43-PM.png",
+    "width": 864,
+    "height": 562
+   },
+   {
+    "hash": "I3201437804946311190990094087594",
+    "type": "image",
+    "file": "Untitled_Artwork-12.jpg",
+    "width": 1640,
+    "height": 1473
+   }
+  ],
+  "used_media_files": [
+   "vertical.png",
+   "IMG_0771.jpg",
+   "IMG_0831.jpg",
+   "Screenshot-2026-01-05-at-2.57.42PM.png",
+   "IMG_1073.jpg",
+   "IMG_2329.jpg",
+   "IMG_0245.JPG",
+   "NNnotes.jpeg",
+   "LBplanning.jpeg",
+   "Screenshot-2025-01-29-at-3.03.19-PM.png",
+   "Screenshot-2025-01-23-at-3.55.06-PM.png",
+   "Screenshot-2025-02-14-at-3.29.43-PM.png",
+   "Untitled_Artwork-12.jpg"
+  ]
+ },
+ {
+  "id": "O2204609299",
+  "title": "CLOCK AND POND",
+  "slug": "clock-and-pond",
+  "url": "https://juliayoo.com/clock-and-pond",
+  "pinned": false,
+  "pin_options": null,
+  "overlay": false,
+  "thumbnail": "../media/Screenshot-2026-04-22-at-5.08.11PM.png",
+  "media": [
+   {
+    "hash": "N2914929102378522243116988380586",
+    "type": "image",
+    "file": "Screenshot-2026-04-22-at-5.08.11PM.png",
+    "width": 1126,
+    "height": 434
+   },
+   {
+    "hash": "C2926312883755482188614786626986",
+    "type": "image",
+    "file": "MagicEraser_260423_112443.PNG",
+    "width": 951,
+    "height": 887
+   },
+   {
+    "hash": "J2926318967288763513214104516010",
+    "type": "image",
+    "file": "Screenshot-2026-05-07-at-9.34.05PM.png",
+    "width": 829,
+    "height": 823
+   },
+   {
+    "hash": "X2930849478815722911857828443562",
+    "type": "image",
+    "file": "P1121216.JPG",
+    "width": 5776,
+    "height": 4336
+   },
+   {
+    "hash": "X2946390759019369874807259936170",
+    "type": "image",
+    "file": "julia-install.6-copy.JPG",
+    "width": 1800,
+    "height": 1200
+   },
+   {
+    "hash": "M2946390758908689410365002626474",
+    "type": "image",
+    "file": "julia-install.5-copy.JPG",
+    "width": 1800,
+    "height": 1200
+   },
+   {
+    "hash": "W2946391980396741739190381983146",
+    "type": "image",
+    "file": "julia-install.19-copy.JPG",
+    "width": 1800,
+    "height": 1200
+   }
+  ],
+  "used_media_files": [
+   "Screenshot-2026-04-22-at-5.08.11PM.png",
+   "MagicEraser_260423_112443.PNG",
+   "Screenshot-2026-05-07-at-9.34.05PM.png",
+   "P1121216.JPG",
+   "julia-install.6-copy.JPG",
+   "julia-install.5-copy.JPG",
+   "julia-install.19-copy.JPG"
+  ]
+ },
+ {
+  "id": "O2685474673",
+  "title": "DESIGN",
+  "slug": "design",
+  "url": "https://juliayoo.com/design",
+  "pinned": false,
+  "pin_options": null,
+  "overlay": false,
+  "thumbnail": "../media/IMG_0133.jpeg",
+  "media": [
+   {
+    "hash": "A2930883673877253740580430951850",
+    "type": "image",
+    "file": "WICS_DESIGN_FRONT.png",
+    "width": 2360,
+    "height": 1640
+   },
+   {
+    "hash": "N2930885363857265309407292700074",
+    "type": "image",
+    "file": "IMG_0133.jpeg",
+    "width": 2236,
+    "height": 639
+   },
+   {
+    "hash": "C2930892525418270301592807028138",
+    "type": "image",
+    "file": "Screenshot-2026-05-10-at-6.26.38PM.png",
+    "width": 836,
+    "height": 708
+   },
+   {
+    "hash": "L2930895391138408896445360125354",
+    "type": "image",
+    "file": "AACCATALOGUE-03.jpg",
+    "width": 792,
+    "height": 612
+   },
+   {
+    "hash": "Y2930895824065045562334827001258",
+    "type": "image",
+    "file": "Screenshot-2026-05-10-at-6.28.55PM.png",
+    "width": 1004,
+    "height": 784
+   },
+   {
+    "hash": "F3116932755385340173361355175338",
+    "type": "image",
+    "file": "SHOPPINGCART-BLACK.png",
+    "width": 360,
+    "height": 504
+   },
+   {
+    "hash": "U3116932755403786917435064726954",
+    "type": "image",
+    "file": "SHIRT_MOCKUP_FINAL.jpg",
+    "width": 7992,
+    "height": 8421
+   },
+   {
+    "hash": "A3116932755366893429287645623722",
+    "type": "image",
+    "file": "GRANNYCART-BLACK.png",
+    "width": 360,
+    "height": 504
+   },
+   {
+    "hash": "Y3116980646582496665141036463530",
+    "type": "image",
+    "file": "Screenshot-2026-09-04-at-12.37.37PM.png",
+    "width": 1062,
+    "height": 1130
+   },
+   {
+    "hash": "F3140979638726508329141256074666",
+    "type": "image",
+    "file": "IMG_0367.jpg",
+    "width": 1090,
+    "height": 1386
+   },
+   {
+    "hash": "A3140981730107670941887960987050",
+    "type": "image",
+    "file": "Screenshot-2026-09-19-at-2.02.38PM.png",
+    "width": 1772,
+    "height": 1362
+   },
+   {
+    "hash": "W3223974742668898797839800612266",
+    "type": "image",
+    "file": "Screenshot-2026-11-10-at-2.46.59PM.png",
+    "width": 1088,
+    "height": 1434
+   }
+  ],
+  "used_media_files": [
+   "WICS_DESIGN_FRONT.png",
+   "IMG_0133.jpeg",
+   "Screenshot-2026-05-10-at-6.26.38PM.png",
+   "AACCATALOGUE-03.jpg",
+   "Screenshot-2026-05-10-at-6.28.55PM.png",
+   "SHOPPINGCART-BLACK.png",
+   "SHIRT_MOCKUP_FINAL.jpg",
+   "GRANNYCART-BLACK.png",
+   "Screenshot-2026-09-04-at-12.37.37PM.png",
+   "IMG_0367.jpg",
+   "Screenshot-2026-09-19-at-2.02.38PM.png",
+   "Screenshot-2026-11-10-at-2.46.59PM.png"
+  ]
+ },
+ {
+  "id": "X3562818978",
+  "title": "DJM",
+  "slug": "djm",
+  "url": "https://juliayoo.com/djm",
+  "pinned": false,
+  "pin_options": null,
+  "overlay": false,
+  "thumbnail": "../media/vertical.png",
+  "media": [
+   {
+    "hash": "A2588247578204823136466257772839",
+    "type": "image",
+    "file": "vertical.png",
+    "width": 2000,
+    "height": 3000
+   },
+   {
+    "hash": "K2667546407926684708016641815978",
+    "type": "image",
+    "file": "djm.png",
+    "width": 1500,
+    "height": 906
+   },
+   {
+    "hash": "G2668151271241518886543522280874",
+    "type": "image",
+    "file": "Screenshot-2024-12-05-at-11.51.00-PM.png",
+    "width": 1000,
+    "height": 560
+   }
+  ],
+  "used_media_files": [
+   "vertical.png",
+   "djm.png",
+   "Screenshot-2024-12-05-at-11.51.00-PM.png"
+  ]
+ },
+ {
+  "id": "C3410038517",
+  "title": "EDU",
+  "slug": "edu",
+  "url": "https://juliayoo.com/edu",
+  "pinned": false,
+  "pin_options": null,
+  "overlay": false,
+  "thumbnail": "../media/julia-install.13.JPG",
+  "media": [
+   {
+    "hash": "P2946394457536216421351230289322",
+    "type": "image",
+    "file": "julia-install.13.JPG",
+    "width": 6240,
+    "height": 4160
+   },
+   {
+    "hash": "K3098187701929664940281705018794",
+    "type": "image",
+    "file": "Screenshot-2026-08-23-at-6.37.59PM.png",
+    "width": 1148,
+    "height": 1204
+   },
+   {
+    "hash": "V3098326285179000763617399551402",
+    "type": "image",
+    "file": "Screenshot-2026-08-23-at-8.43.13PM.png",
+    "width": 1240,
+    "height": 590
+   },
+   {
+    "hash": "V3098326285160554019543689999786",
+    "type": "image",
+    "file": "Screenshot-2026-08-23-at-8.43.05PM.png",
+    "width": 1312,
+    "height": 950
+   },
+   {
+    "hash": "S3106322753660635274764427212202",
+    "type": "image",
+    "file": "JBARRET_1H8A5486.jpg",
+    "width": 1024,
+    "height": 1536
+   },
+   {
+    "hash": "J3106322753623741786617008108970",
+    "type": "image",
+    "file": "EBIENAIME_0K1A0142.jpg",
+    "width": 1024,
+    "height": 683
+   },
+   {
+    "hash": "X3106322753715975506985555867050",
+    "type": "image",
+    "file": "LOSMAN_1I8A0466.jpg",
+    "width": 1024,
+    "height": 683
+   },
+   {
+    "hash": "R3106322753697528762911846315434",
+    "type": "image",
+    "file": "LOSMAN_1I8A0426.jpg",
+    "width": 1024,
+    "height": 1536
+   },
+   {
+    "hash": "B3106322753605295042543298557354",
+    "type": "image",
+    "file": "AVAZQUEZ_1H8A0310.jpg",
+    "width": 1024,
+    "height": 683
+   },
+   {
+    "hash": "J3149013094497983874204585702826",
+    "type": "image",
+    "file": "EBIENAIME_0K1A0176.jpg",
+    "width": 1024,
+    "height": 1536
+   },
+   {
+    "hash": "U3149013094516430618278295254442",
+    "type": "image",
+    "file": "IMG_2823.JPG",
+    "width": 3984,
+    "height": 2656
+   },
+   {
+    "hash": "P3149013698776426240782077539754",
+    "type": "image",
+    "file": "TMMNGUYEN_055A5728.jpg",
+    "width": 1024,
+    "height": 683
+   },
+   {
+    "hash": "P3149013698739532752634658436522",
+    "type": "image",
+    "file": "TMMNGUYEN_055A5724.jpg",
+    "width": 1024,
+    "height": 683
+   }
+  ],
+  "used_media_files": [
+   "julia-install.13.JPG",
+   "Screenshot-2026-08-23-at-6.37.59PM.png",
+   "Screenshot-2026-08-23-at-8.43.13PM.png",
+   "Screenshot-2026-08-23-at-8.43.05PM.png",
+   "JBARRET_1H8A5486.jpg",
+   "EBIENAIME_0K1A0142.jpg",
+   "LOSMAN_1I8A0466.jpg",
+   "LOSMAN_1I8A0426.jpg",
+   "AVAZQUEZ_1H8A0310.jpg",
+   "EBIENAIME_0K1A0176.jpg",
+   "IMG_2823.JPG",
+   "TMMNGUYEN_055A5728.jpg",
+   "TMMNGUYEN_055A5724.jpg"
+  ]
+ },
+ {
+  "id": "B1131304046",
+  "title": "GAMEBOY",
+  "slug": "gameboy",
+  "url": "https://juliayoo.com/gameboy",
+  "pinned": false,
+  "pin_options": null,
+  "overlay": false,
+  "thumbnail": "../media/vertical.png",
+  "media": [
+   {
+    "hash": "A2588247578204823136466257772839",
+    "type": "image",
+    "file": "vertical.png",
+    "width": 2000,
+    "height": 3000
+   },
+   {
+    "hash": "E2756878558495950349369000342954",
+    "type": "image",
+    "file": "fullcomposite.jpg",
+    "width": 2100,
+    "height": 1500
+   },
+   {
+    "hash": "Y2756879558106564959615892862378",
+    "type": "image",
+    "file": "caselines.jpg",
+    "width": 1573,
+    "height": 394
+   },
+   {
+    "hash": "C2926315785133177077947902997930",
+    "type": "image",
+    "file": "Screenshot-2026-05-07-at-9.31.27PM.png",
+    "width": 1092,
+    "height": 834
+   },
+   {
+    "hash": "O3169704617711381544591771841962",
+    "type": "image",
+    "file": "iaritzamenjivar-2018.jpg",
+    "width": 720,
+    "height": 480
+   },
+   {
+    "hash": "G3169704617656041312370643187114",
+    "type": "image",
+    "file": "iaritzamenjivar-2012.jpg",
+    "width": 480,
+    "height": 720
+   }
+  ],
+  "used_media_files": [
+   "vertical.png",
+   "fullcomposite.jpg",
+   "caselines.jpg",
+   "Screenshot-2026-05-07-at-9.31.27PM.png",
+   "iaritzamenjivar-2018.jpg",
+   "iaritzamenjivar-2012.jpg"
+  ]
+ },
+ {
+  "id": "D2339014276",
+  "title": "Information",
+  "slug": "information",
+  "url": "https://juliayoo.com/information",
+  "pinned": false,
+  "pin_options": null,
+  "overlay": false,
+  "thumbnail": "../media/BookScanCenter28.jpg",
+  "media": [
+   {
+    "hash": "J2667558319063120078568958473642",
+    "type": "image",
+    "file": "BookScanCenter28.jpg",
+    "width": 800,
+    "height": 636
+   },
+   {
+    "hash": "D2697770546294603460727202395562",
+    "type": "image",
+    "file": "headshot.JPG",
+    "width": 6240,
+    "height": 4160
+   },
+   {
+    "hash": "Q3201444709451937516033006646698",
+    "type": "image",
+    "file": "IMG_0513.JPG",
+    "width": 2048,
+    "height": 2048
+   },
+   {
+    "hash": "M3223716001645204943732914533802",
+    "type": "video",
+    "file": "spinning-2frames.mp4",
+    "width": 1920,
+    "height": 1080
+   },
+   {
+    "hash": "F3223718266167507432317470913962",
+    "type": "image",
+    "file": "spinning-2frames.gif",
+    "width": 676,
+    "height": 380
+   }
+  ],
+  "used_media_files": [
+   "BookScanCenter28.jpg",
+   "headshot.JPG",
+   "IMG_0513.JPG",
+   "spinning-2frames.mp4",
+   "spinning-2frames.gif"
+  ]
+ },
+ {
+  "id": "R1737306599",
+  "title": "ALL PROJECTS",
+  "slug": "all-projects",
+  "url": "https://juliayoo.com/all-projects",
+  "pinned": false,
+  "pin_options": null,
+  "overlay": false,
+  "thumbnail": "../media/POLAROID1.jpg",
+  "media": [
+   {
+    "hash": "K2667546407926684708016641815978",
+    "type": "image",
+    "file": "djm.png",
+    "width": 1500,
+    "height": 906
+   },
+   {
+    "hash": "T2667573830524383291309302232490",
+    "type": "image",
+    "file": "IMG_0771.jpg",
+    "width": 2500,
+    "height": 1667
+   },
+   {
+    "hash": "F2667582597616205482879351010730",
+    "type": "image",
+    "file": "installwide.jpg",
+    "width": 2500,
+    "height": 1667
+   },
+   {
+    "hash": "K2668135753692830129479026488746",
+    "type": "embed",
+    "name": "They'll definitely remember all your efforts",
+    "url": "https://youtu.be/TdY1STwlnLc?si=jgl-My3o7amW7oTj",
+    "width": 200,
+    "height": 113
+   },
+   {
+    "hash": "A2668142139070184732187737470378",
+    "type": "embed",
+    "name": "DISEUSE (2024)",
+    "url": "https://youtu.be/qLia_-oYMNE?si=3TDk5yq63-gK4j68",
+    "width": 200,
+    "height": 113
+   },
+   {
+    "hash": "E2756878558495950349369000342954",
+    "type": "image",
+    "file": "fullcomposite.jpg",
+    "width": 2100,
+    "height": 1500
+   },
+   {
+    "hash": "F2765168645813701199483441001898",
+    "type": "image",
+    "file": "iphone.gif",
+    "width": 154,
+    "height": 154
+   },
+   {
+    "hash": "V2916198470412387163460618958250",
+    "type": "image",
+    "file": "POLAROID1.jpg",
+    "width": 4629,
+    "height": 3901
+   },
+   {
+    "hash": "M2916204196853596709190436664746",
+    "type": "image",
+    "file": "LOG1-copy.jpg",
+    "width": 6662,
+    "height": 3960
+   },
+   {
+    "hash": "S2946388635928254199353835795882",
+    "type": "image",
+    "file": "julia-install.18-copy.JPG",
+    "width": 1800,
+    "height": 1200
+   },
+   {
+    "hash": "X2946390759019369874807259936170",
+    "type": "image",
+    "file": "julia-install.6-copy.JPG",
+    "width": 1800,
+    "height": 1200
+   },
+   {
+    "hash": "M3087078611240067532601535247786",
+    "type": "image",
+    "file": "Screenshot-2026-08-16-at-6.21.04PM.png",
+    "width": 1412,
+    "height": 938
+   },
+   {
+    "hash": "J3106322753623741786617008108970",
+    "type": "image",
+    "file": "EBIENAIME_0K1A0142.jpg",
+    "width": 1024,
+    "height": 683
+   },
+   {
+    "hash": "F3116932755385340173361355175338",
+    "type": "image",
+    "file": "SHOPPINGCART-BLACK.png",
+    "width": 360,
+    "height": 504
+   },
+   {
+    "hash": "A3116932755366893429287645623722",
+    "type": "image",
+    "file": "GRANNYCART-BLACK.png",
+    "width": 360,
+    "height": 504
+   }
+  ],
+  "used_media_files": [
+   "djm.png",
+   "IMG_0771.jpg",
+   "installwide.jpg",
+   "https://youtu.be/TdY1STwlnLc?si=jgl-My3o7amW7oTj",
+   "https://youtu.be/qLia_-oYMNE?si=3TDk5yq63-gK4j68",
+   "fullcomposite.jpg",
+   "iphone.gif",
+   "POLAROID1.jpg",
+   "LOG1-copy.jpg",
+   "julia-install.18-copy.JPG",
+   "julia-install.6-copy.JPG",
+   "Screenshot-2026-08-16-at-6.21.04PM.png",
+   "EBIENAIME_0K1A0142.jpg",
+   "SHOPPINGCART-BLACK.png",
+   "GRANNYCART-BLACK.png"
+  ]
+ },
+ {
+  "id": "V1808819362",
+  "title": "CV",
+  "slug": "cv",
+  "url": "https://juliayoo.com/cv",
+  "pinned": false,
+  "pin_options": null,
+  "overlay": false,
+  "thumbnail": "../media/vertical.png",
+  "media": [
+   {
+    "hash": "A2588247578204823136466257772839",
+    "type": "image",
+    "file": "vertical.png",
+    "width": 2000,
+    "height": 3000
+   }
+  ],
+  "used_media_files": [
+   "vertical.png"
+  ]
+ },
+ {
+  "id": "B0105339941",
+  "title": "LANDLINE",
+  "slug": "landline",
+  "url": "https://juliayoo.com/landline",
+  "pinned": false,
+  "pin_options": null,
+  "overlay": false,
+  "thumbnail": "../media/Screenshot-2026-04-22-at-5.08.11PM.png",
+  "media": [
+   {
+    "hash": "N2914929102378522243116988380586",
+    "type": "image",
+    "file": "Screenshot-2026-04-22-at-5.08.11PM.png",
+    "width": 1126,
+    "height": 434
+   },
+   {
+    "hash": "P2914971211333068366195458323882",
+    "type": "image",
+    "file": "Screenshot-2026-04-30-at-6.41.42PM.png",
+    "width": 456,
+    "height": 298
+   },
+   {
+    "hash": "K2914972578144570507704685311402",
+    "type": "image",
+    "file": "IMG_5803-2.JPG",
+    "width": 3024,
+    "height": 4032
+   },
+   {
+    "hash": "K2930899913136357637457424168362",
+    "type": "image",
+    "file": "P1121241.JPG",
+    "width": 5776,
+    "height": 4336
+   },
+   {
+    "hash": "S2946388635928254199353835795882",
+    "type": "image",
+    "file": "julia-install.18-copy.JPG",
+    "width": 1800,
+    "height": 1200
+   },
+   {
+    "hash": "P2946394457536216421351230289322",
+    "type": "image",
+    "file": "julia-install.13.JPG",
+    "width": 6240,
+    "height": 4160
+   }
+  ],
+  "used_media_files": [
+   "Screenshot-2026-04-22-at-5.08.11PM.png",
+   "Screenshot-2026-04-30-at-6.41.42PM.png",
+   "IMG_5803-2.JPG",
+   "P1121241.JPG",
+   "julia-install.18-copy.JPG",
+   "julia-install.13.JPG"
+  ]
+ },
+ {
+  "id": "T3027581995",
+  "title": "MOM AND i",
+  "slug": "mom-and-i",
+  "url": "https://juliayoo.com/mom-and-i",
+  "pinned": false,
+  "pin_options": null,
+  "overlay": false,
+  "thumbnail": "../media/vertical.png",
+  "media": [
+   {
+    "hash": "A2588247578204823136466257772839",
+    "type": "image",
+    "file": "vertical.png",
+    "width": 2000,
+    "height": 3000
+   },
+   {
+    "hash": "F2667582597616205482879351010730",
+    "type": "image",
+    "file": "installwide.jpg",
+    "width": 2500,
+    "height": 1667
+   }
+  ],
+  "used_media_files": [
+   "vertical.png",
+   "installwide.jpg"
+  ]
+ },
+ {
+  "id": "D1092978259",
+  "title": "POLAROID",
+  "slug": "polaroid",
+  "url": "https://juliayoo.com/polaroid",
+  "pinned": false,
+  "pin_options": null,
+  "overlay": false,
+  "thumbnail": "../media/Screenshot-2026-04-22-at-5.08.11PM.png",
+  "media": [
+   {
+    "hash": "N2914929102378522243116988380586",
+    "type": "image",
+    "file": "Screenshot-2026-04-22-at-5.08.11PM.png",
+    "width": 1126,
+    "height": 434
+   },
+   {
+    "hash": "P2914933988957920856924630562218",
+    "type": "image",
+    "file": "Screenshot-2026-04-30-at-6.07.23PM.png",
+    "width": 598,
+    "height": 402
+   },
+   {
+    "hash": "D2914933988865687136556082804138",
+    "type": "image",
+    "file": "Screenshot-2026-04-30-at-6.07.58PM.png",
+    "width": 988,
+    "height": 498
+   },
+   {
+    "hash": "X2914935802678691672195164550570",
+    "type": "image",
+    "file": "Screenshot-2026-04-30-at-6.08.54PM.png",
+    "width": 1010,
+    "height": 604
+   },
+   {
+    "hash": "C2914960369074771602669400503722",
+    "type": "image",
+    "file": "ComfyUI_00610_.png",
+    "width": 1328,
+    "height": 1000
+   },
+   {
+    "hash": "V2916198470412387163460618958250",
+    "type": "image",
+    "file": "POLAROID1.jpg",
+    "width": 4629,
+    "height": 3901
+   },
+   {
+    "hash": "A2916201584222786805632931739050",
+    "type": "image",
+    "file": "POLAROID2.jpg",
+    "width": 4697,
+    "height": 4000
+   },
+   {
+    "hash": "V2932186640275818937363797915050",
+    "type": "image",
+    "file": "P1121225.JPG",
+    "width": 1440,
+    "height": 1081
+   },
+   {
+    "hash": "W2932188293454576079140104189354",
+    "type": "image",
+    "file": "P1121205.JPG",
+    "width": 1903,
+    "height": 2064
+   },
+   {
+    "hash": "R2946389103829917628996612535722",
+    "type": "image",
+    "file": "julia-install.7-copy.JPG",
+    "width": 1800,
+    "height": 1200
+   },
+   {
+    "hash": "J2946395036431938942504379102634",
+    "type": "image",
+    "file": "julia-install.4.JPG",
+    "width": 6240,
+    "height": 4160
+   },
+   {
+    "hash": "N3100998773367580499403625215402",
+    "type": "image",
+    "file": "processed-B702E14C-76F8-481D-8CC8-F62D9BE70BEC-1.jpeg",
+    "width": 2420,
+    "height": 1816
+   },
+   {
+    "hash": "M3106322753752868995132974970282",
+    "type": "image",
+    "file": "MTAVARES_1I8A0673.jpg",
+    "width": 1024,
+    "height": 683
+   },
+   {
+    "hash": "K3106322753586848298469589005738",
+    "type": "image",
+    "file": "AVAZQUEZ_1H8A0304.jpg",
+    "width": 1024,
+    "height": 1536
+   },
+   {
+    "hash": "N3144023856607416631472838423978",
+    "type": "image",
+    "file": "Screenshot-2026-09-21-at-11.49.45AM.png",
+    "width": 1462,
+    "height": 1564
+   },
+   {
+    "hash": "W3144023856570523143325419320746",
+    "type": "image",
+    "file": "Screenshot-2026-09-21-at-11.49.26AM.png",
+    "width": 1486,
+    "height": 1568
+   },
+   {
+    "hash": "P3144023856644310119620257527210",
+    "type": "image",
+    "file": "Screenshot-2026-09-21-at-11.50.05AM.png",
+    "width": 978,
+    "height": 1526
+   },
+   {
+    "hash": "R3227165197131898176715528353194",
+    "type": "image",
+    "file": "polaroid-1.gif",
+    "width": 442,
+    "height": 248
+   }
+  ],
+  "used_media_files": [
+   "Screenshot-2026-04-22-at-5.08.11PM.png",
+   "Screenshot-2026-04-30-at-6.07.23PM.png",
+   "Screenshot-2026-04-30-at-6.07.58PM.png",
+   "Screenshot-2026-04-30-at-6.08.54PM.png",
+   "ComfyUI_00610_.png",
+   "POLAROID1.jpg",
+   "POLAROID2.jpg",
+   "P1121225.JPG",
+   "P1121205.JPG",
+   "julia-install.7-copy.JPG",
+   "julia-install.4.JPG",
+   "processed-B702E14C-76F8-481D-8CC8-F62D9BE70BEC-1.jpeg",
+   "MTAVARES_1I8A0673.jpg",
+   "AVAZQUEZ_1H8A0304.jpg",
+   "Screenshot-2026-09-21-at-11.49.45AM.png",
+   "Screenshot-2026-09-21-at-11.49.26AM.png",
+   "Screenshot-2026-09-21-at-11.50.05AM.png",
+   "polaroid-1.gif"
+  ]
+ },
+ {
+  "id": "W0290005012",
+  "title": "ROCK AND LOG",
+  "slug": "rock-and-log",
+  "url": "https://juliayoo.com/rock-and-log",
+  "pinned": false,
+  "pin_options": null,
+  "overlay": false,
+  "thumbnail": "../media/Screenshot-2026-04-22-at-5.08.11PM.png",
+  "media": [
+   {
+    "hash": "N2914929102378522243116988380586",
+    "type": "image",
+    "file": "Screenshot-2026-04-22-at-5.08.11PM.png",
+    "width": 1126,
+    "height": 434
+   },
+   {
+    "hash": "A2914929102433862475338117035434",
+    "type": "image",
+    "file": "Screenshot-2026-04-22-at-1.09.36PM.png",
+    "width": 1032,
+    "height": 1366
+   },
+   {
+    "hash": "X2914946201975322993733759415722",
+    "type": "image",
+    "file": "Screenshot-2026-04-30-at-6.19.07PM.png",
+    "width": 1180,
+    "height": 598
+   },
+   {
+    "hash": "U2914950468817907707195305506218",
+    "type": "image",
+    "file": "Screenshot-2026-04-30-at-6.22.52PM.png",
+    "width": 1112,
+    "height": 700
+   },
+   {
+    "hash": "M2916204196853596709190436664746",
+    "type": "image",
+    "file": "LOG1-copy.jpg",
+    "width": 6662,
+    "height": 3960
+   },
+   {
+    "hash": "J2916204437675840591468633011626",
+    "type": "image",
+    "file": "LOG3.jpg",
+    "width": 6908,
+    "height": 4143
+   },
+   {
+    "hash": "S2932191565980761731509399074218",
+    "type": "image",
+    "file": "P1121208.JPG",
+    "width": 1440,
+    "height": 1227
+   },
+   {
+    "hash": "D2946389928196463539002764703146",
+    "type": "image",
+    "file": "julia-install.10-copy.JPG",
+    "width": 1800,
+    "height": 1200
+   },
+   {
+    "hash": "O3106322753734422251059265418666",
+    "type": "image",
+    "file": "MTAVARES_1I8A0668.jpg",
+    "width": 1024,
+    "height": 683
+   },
+   {
+    "hash": "U3144023856588969887399128872362",
+    "type": "image",
+    "file": "Screenshot-2026-09-21-at-11.49.33AM.png",
+    "width": 1524,
+    "height": 1580
+   },
+   {
+    "hash": "O3144023856625863375546547975594",
+    "type": "image",
+    "file": "Screenshot-2026-09-21-at-11.49.55AM.png",
+    "width": 1474,
+    "height": 1548
+   }
+  ],
+  "used_media_files": [
+   "Screenshot-2026-04-22-at-5.08.11PM.png",
+   "Screenshot-2026-04-22-at-1.09.36PM.png",
+   "Screenshot-2026-04-30-at-6.19.07PM.png",
+   "Screenshot-2026-04-30-at-6.22.52PM.png",
+   "LOG1-copy.jpg",
+   "LOG3.jpg",
+   "P1121208.JPG",
+   "julia-install.10-copy.JPG",
+   "MTAVARES_1I8A0668.jpg",
+   "Screenshot-2026-09-21-at-11.49.33AM.png",
+   "Screenshot-2026-09-21-at-11.49.55AM.png"
+  ]
+ },
+ {
+  "id": "E2178636612",
+  "title": "SAY IT BACK",
+  "slug": "say-it-back",
+  "url": "https://juliayoo.com/say-it-back",
+  "pinned": false,
+  "pin_options": null,
+  "overlay": false,
+  "thumbnail": "../media/vertical.png",
+  "media": [
+   {
+    "hash": "A2588247578204823136466257772839",
+    "type": "image",
+    "file": "vertical.png",
+    "width": 2000,
+    "height": 3000
+   },
+   {
+    "hash": "K2667542767055913391815020262826",
+    "type": "image",
+    "file": "IMG_0436.jpg",
+    "width": 4032,
+    "height": 3024
+   },
+   {
+    "hash": "J2667542883657782681733096027562",
+    "type": "image",
+    "file": "IMG_0387.jpg",
+    "width": 3024,
+    "height": 4032
+   },
+   {
+    "hash": "K2667543730750717290549415785898",
+    "type": "image",
+    "file": "IMG_0469.jpg",
+    "width": 1248,
+    "height": 998
+   },
+   {
+    "hash": "P2667543990204172687274259264938",
+    "type": "image",
+    "file": "Untitled-1.jpg",
+    "width": 1248,
+    "height": 936
+   },
+   {
+    "hash": "K2667546407926684708016641815978",
+    "type": "image",
+    "file": "djm.png",
+    "width": 1500,
+    "height": 906
+   },
+   {
+    "hash": "O2697768303188970841719435441578",
+    "type": "image",
+    "file": "Screenshot-2025-12-15-at-10.57.09AM.png",
+    "width": 720,
+    "height": 543
+   },
+   {
+    "hash": "D2697770546294603460727202395562",
+    "type": "image",
+    "file": "headshot.JPG",
+    "width": 6240,
+    "height": 4160
+   },
+   {
+    "hash": "U2731506480337374456427487442346",
+    "type": "image",
+    "file": "Screenshot-2026-01-05-at-2.57.42PM.png",
+    "width": 2202,
+    "height": 1382
+   },
+   {
+    "hash": "U2731516180041236782531337270698",
+    "type": "image",
+    "file": "IMG_1073.jpg",
+    "width": 576,
+    "height": 646
+   },
+   {
+    "hash": "K2731518312411064727060665873834",
+    "type": "image",
+    "file": "IMG_2329.jpg",
+    "width": 1052,
+    "height": 1484
+   },
+   {
+    "hash": "P2731520170496255039602671498666",
+    "type": "image",
+    "file": "IMG_0245.JPG",
+    "width": 770,
+    "height": 734
+   },
+   {
+    "hash": "J2731522428580643846462594364842",
+    "type": "image",
+    "file": "IMG_0251.jpg",
+    "width": 864,
+    "height": 1098
+   },
+   {
+    "hash": "J2731522428562197102388884813226",
+    "type": "image",
+    "file": "IMG_0249.jpg",
+    "width": 881,
+    "height": 1190
+   },
+   {
+    "hash": "T2731522428543750358315175261610",
+    "type": "image",
+    "file": "IMG_0248.jpg",
+    "width": 1350,
+    "height": 1649
+   },
+   {
+    "hash": "L2731522428599090590536303916458",
+    "type": "image",
+    "file": "IMG_0250.jpg",
+    "width": 1071,
+    "height": 1827
+   },
+   {
+    "hash": "K2731522428525303614241465709994",
+    "type": "image",
+    "file": "IMG_0247.jpg",
+    "width": 954,
+    "height": 732
+   },
+   {
+    "hash": "T2731531315650089493439566853546",
+    "type": "image",
+    "file": "Screenshot-2026-01-05-at-3.21.43PM.png",
+    "width": 864,
+    "height": 353
+   },
+   {
+    "hash": "R2756860547002803058994254722474",
+    "type": "image",
+    "file": "phonelines.jpg",
+    "width": 1234,
+    "height": 536
+   },
+   {
+    "hash": "F2765168645813701199483441001898",
+    "type": "image",
+    "file": "iphone.gif",
+    "width": 154,
+    "height": 154
+   },
+   {
+    "hash": "Z2765168645795254455409731450282",
+    "type": "image",
+    "file": "Adobe-Express---finger.gif",
+    "width": 212,
+    "height": 120
+   }
+  ],
+  "used_media_files": [
+   "vertical.png",
+   "IMG_0436.jpg",
+   "IMG_0387.jpg",
+   "IMG_0469.jpg",
+   "Untitled-1.jpg",
+   "djm.png",
+   "Screenshot-2025-12-15-at-10.57.09AM.png",
+   "headshot.JPG",
+   "Screenshot-2026-01-05-at-2.57.42PM.png",
+   "IMG_1073.jpg",
+   "IMG_2329.jpg",
+   "IMG_0245.JPG",
+   "IMG_0251.jpg",
+   "IMG_0249.jpg",
+   "IMG_0248.jpg",
+   "IMG_0250.jpg",
+   "IMG_0247.jpg",
+   "Screenshot-2026-01-05-at-3.21.43PM.png",
+   "phonelines.jpg",
+   "iphone.gif",
+   "Adobe-Express---finger.gif"
+  ]
+ },
+ {
+  "id": "I2389691872",
+  "title": "THEYLL DEFINITELY REMEMBER",
+  "slug": "theyll-definitely-remember",
+  "url": "https://juliayoo.com/theyll-definitely-remember",
+  "pinned": false,
+  "pin_options": null,
+  "overlay": false,
+  "thumbnail": "../media/vertical.png",
+  "media": [
+   {
+    "hash": "A2588247578204823136466257772839",
+    "type": "image",
+    "file": "vertical.png",
+    "width": 2000,
+    "height": 3000
+   },
+   {
+    "hash": "K2668135753692830129479026488746",
+    "type": "embed",
+    "name": "They'll definitely remember all your efforts",
+    "url": "https://youtu.be/TdY1STwlnLc?si=jgl-My3o7amW7oTj",
+    "width": 200,
+    "height": 113
+   }
+  ],
+  "used_media_files": [
+   "vertical.png",
+   "https://youtu.be/TdY1STwlnLc?si=jgl-My3o7amW7oTj"
+  ]
+ },
+ {
+  "id": "D3849496633",
+  "title": "VIDEO INSTALLATION",
+  "slug": "video-installation",
+  "url": "https://juliayoo.com/video-installation",
+  "pinned": false,
+  "pin_options": null,
+  "overlay": false,
+  "thumbnail": "../media/vertical.png",
+  "media": [
+   {
+    "hash": "A2588247578204823136466257772839",
+    "type": "image",
+    "file": "vertical.png",
+    "width": 2000,
+    "height": 3000
+   },
+   {
+    "hash": "A2668142139070184732187737470378",
+    "type": "embed",
+    "name": "DISEUSE (2024)",
+    "url": "https://youtu.be/qLia_-oYMNE?si=3TDk5yq63-gK4j68",
+    "width": 200,
+    "height": 113
+   },
+   {
+    "hash": "R2668142766075015797575396898218",
+    "type": "embed",
+    "name": "i could only exist in (2023)",
+    "url": "https://youtu.be/ZOXxFUA6RCo?si=SY5FXQF-ksfLTyk_",
+    "width": 200,
+    "height": 113
+   },
+   {
+    "hash": "Q2668143870610710699082219009450",
+    "type": "embed",
+    "name": "i could only exist in (2023)",
+    "url": "https://youtu.be/ZOXxFUA6RCo?si=SY5FXQF-ksfLTyk_",
+    "width": 200,
+    "height": 113
+   }
+  ],
+  "used_media_files": [
+   "vertical.png",
+   "https://youtu.be/qLia_-oYMNE?si=3TDk5yq63-gK4j68",
+   "https://youtu.be/ZOXxFUA6RCo?si=SY5FXQF-ksfLTyk_",
+   "https://youtu.be/ZOXxFUA6RCo?si=SY5FXQF-ksfLTyk_"
+  ]
+ },
+ {
+  "id": "E1600556178",
+  "title": "WEB",
+  "slug": "web",
+  "url": "https://juliayoo.com/web",
+  "pinned": false,
+  "pin_options": null,
+  "overlay": false,
+  "thumbnail": "../media/vertical.png",
+  "media": [
+   {
+    "hash": "A2588247578204823136466257772839",
+    "type": "image",
+    "file": "vertical.png",
+    "width": 2000,
+    "height": 3000
+   },
+   {
+    "hash": "F2697763742286838849253927040426",
+    "type": "image",
+    "file": "Screenshot-2025-12-15-at-10.54.09AM.png",
+    "width": 1022,
+    "height": 1432
+   },
+   {
+    "hash": "O2697763742231498617032798385578",
+    "type": "image",
+    "file": "Screenshot-2025-12-15-at-10.53.56AM.png",
+    "width": 1038,
+    "height": 1436
+   },
+   {
+    "hash": "L2697767889446948012487902246314",
+    "type": "image",
+    "file": "Screenshot-2025-12-15-at-10.57.09AM-L26977.png",
+    "width": 720,
+    "height": 543
+   },
+   {
+    "hash": "P2930883673858806996506721400234",
+    "type": "image",
+    "file": "IMG_0133-P29308.jpeg",
+    "width": 2360,
+    "height": 1640
+   },
+   {
+    "hash": "A2930883673877253740580430951850",
+    "type": "image",
+    "file": "WICS_DESIGN_FRONT.png",
+    "width": 2360,
+    "height": 1640
+   },
+   {
+    "hash": "N2930885363857265309407292700074",
+    "type": "image",
+    "file": "IMG_0133.jpeg",
+    "width": 2236,
+    "height": 639
+   },
+   {
+    "hash": "P2930886807333435821253416203690",
+    "type": "image",
+    "file": "AACTOTEMOCK-02.png",
+    "width": 1366,
+    "height": 768
+   },
+   {
+    "hash": "C2930892525418270301592807028138",
+    "type": "image",
+    "file": "Screenshot-2026-05-10-at-6.26.38PM.png",
+    "width": 836,
+    "height": 708
+   },
+   {
+    "hash": "L2930895391138408896445360125354",
+    "type": "image",
+    "file": "AACCATALOGUE-03.jpg",
+    "width": 792,
+    "height": 612
+   },
+   {
+    "hash": "Y2930895824065045562334827001258",
+    "type": "image",
+    "file": "Screenshot-2026-05-10-at-6.28.55PM.png",
+    "width": 1004,
+    "height": 784
+   },
+   {
+    "hash": "Y3098143142085360951931078718890",
+    "type": "image",
+    "file": "Screenshot-2026-08-23-at-5.57.39PM.png",
+    "width": 1344,
+    "height": 1008
+   },
+   {
+    "hash": "K3098145397273610939218601981354",
+    "type": "image",
+    "file": "Screenshot-2026-08-23-at-5.59.47PM.png",
+    "width": 2082,
+    "height": 1466
+   },
+   {
+    "hash": "D3098149533642374819332489491882",
+    "type": "image",
+    "file": "Screenshot-2026-08-23-at-5.59.47PM-D30981.png",
+    "width": 2082,
+    "height": 1466
+   },
+   {
+    "hash": "X3098150795602583645876625094058",
+    "type": "image",
+    "file": "Screenshot-2026-08-23-at-6.04.46PM.png",
+    "width": 1774,
+    "height": 1374
+   },
+   {
+    "hash": "Y3149022737035386315882535073194",
+    "type": "image",
+    "file": "fff.webp",
+    "width": 1200,
+    "height": 647
+   },
+   {
+    "hash": "W3149023242605301144040216212906",
+    "type": "image",
+    "file": "ffflanding.webp",
+    "width": 1920,
+    "height": 1035
+   },
+   {
+    "hash": "S3149046431232512953221751518634",
+    "type": "image",
+    "file": "Screenshot-2026-09-24-at-3.29.04PM.png",
+    "width": 1002,
+    "height": 570
+   },
+   {
+    "hash": "Q3149047075946218329370580497834",
+    "type": "image",
+    "file": "Screenshot-2026-09-24-at-3.29.38PM.png",
+    "width": 1234,
+    "height": 884
+   },
+   {
+    "hash": "Y3182602821418114079074879288746",
+    "type": "image",
+    "file": "View-recent-photos.png",
+    "width": 1206,
+    "height": 2622
+   },
+   {
+    "hash": "G3182603176591724474278586103210",
+    "type": "image",
+    "file": "Mobile---Landingnew.svg",
+    "width": 393,
+    "height": 852
+   },
+   {
+    "hash": "W3182603176554830986131166999978",
+    "type": "image",
+    "file": "Mobile---Home-NEW.png",
+    "width": 393,
+    "height": 852
+   },
+   {
+    "hash": "X3182608337326633511557584401834",
+    "type": "image",
+    "file": "Property-1Variant2-1.svg",
+    "width": 1280,
+    "height": 832
+   },
+   {
+    "hash": "Y3190545903067044402966317774250",
+    "type": "image",
+    "file": "Screenshot-2026-10-20-at-4.23.30PM.png",
+    "width": 2940,
+    "height": 1658
+   },
+   {
+    "hash": "C3201362148706099131573636183466",
+    "type": "image",
+    "file": "Screenshot-2026-10-27-at-11.16.24AM.png",
+    "width": 2938,
+    "height": 1598
+   }
+  ],
+  "used_media_files": [
+   "vertical.png",
+   "Screenshot-2025-12-15-at-10.54.09AM.png",
+   "Screenshot-2025-12-15-at-10.53.56AM.png",
+   "Screenshot-2025-12-15-at-10.57.09AM-L26977.png",
+   "IMG_0133-P29308.jpeg",
+   "WICS_DESIGN_FRONT.png",
+   "IMG_0133.jpeg",
+   "AACTOTEMOCK-02.png",
+   "Screenshot-2026-05-10-at-6.26.38PM.png",
+   "AACCATALOGUE-03.jpg",
+   "Screenshot-2026-05-10-at-6.28.55PM.png",
+   "Screenshot-2026-08-23-at-5.57.39PM.png",
+   "Screenshot-2026-08-23-at-5.59.47PM.png",
+   "Screenshot-2026-08-23-at-5.59.47PM-D30981.png",
+   "Screenshot-2026-08-23-at-6.04.46PM.png",
+   "fff.webp",
+   "ffflanding.webp",
+   "Screenshot-2026-09-24-at-3.29.04PM.png",
+   "Screenshot-2026-09-24-at-3.29.38PM.png",
+   "View-recent-photos.png",
+   "Mobile---Landingnew.svg",
+   "Mobile---Home-NEW.png",
+   "Property-1Variant2-1.svg",
+   "Screenshot-2026-10-20-at-4.23.30PM.png",
+   "Screenshot-2026-10-27-at-11.16.24AM.png"
+  ]
+ }
+]

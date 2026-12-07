@@ -1,0 +1,299 @@
+[
+ {
+  "heading": "Education",
+  "entries": [
+   {
+    "text": "School of the Museum of Fine Arts at Tufts University",
+    "links": [],
+    "detail": "Bachelor of Fine Arts, Min. Computer Science",
+    "year": "2022-2026"
+   },
+   {
+    "text": "Creative Computing Institute at University of Arts London",
+    "links": [],
+    "detail": "Visiting Student, Bachelor of Science, Creative Computing",
+    "year": "2024-2025"
+   }
+  ]
+ },
+ {
+  "heading": "Selected Group Exhibition",
+  "entries": [
+   {
+    "text": "Drawing the Target Around the Arrow, Boston CyberArts- Boston, MA, USA",
+    "links": [],
+    "year": "2026"
+   },
+   {
+    "text": "CyberFrames, Boston CyberArts- Boston, MA, USA",
+    "links": [],
+    "year": "2026"
+   },
+   {
+    "text": "Big Summer Show, Artists for Humanity- Boston, MA, USA",
+    "links": [],
+    "year": "2026"
+   },
+   {
+    "text": "Until We Run Out of Space, Senior Thesis Exhibition- Boston, MA, USA",
+    "links": [],
+    "year": "2026"
+   },
+   {
+    "text": "Recession Indicators at Arts Collaborative- Medford, MA, USA",
+    "links": [],
+    "year": "2026"
+   },
+   {
+    "text": "2x2x2 Group Show at the Cooper Union- New York, NY, USA",
+    "links": [],
+    "year": "2024"
+   },
+   {
+    "text": "Tufts Summer Scholars Research Symposium- Medford, MA",
+    "links": [],
+    "year": "2024"
+   },
+   {
+    "text": "SOAK CITY: 800 King Gallery Showcase- Toronto, ON, Canada",
+    "links": [],
+    "year": "2024"
+   },
+   {
+    "text": "SMFA Annual Award Winners Show: the Well Gallery- Boston, MA, USA",
+    "links": [],
+    "year": "2024"
+   },
+   {
+    "text": "RESONANCE SOUND & VIDEO SHOWCASE - Medford, MA, USA",
+    "links": [],
+    "year": "2024"
+   },
+   {
+    "text": "School of the Museum of Fine Arts: FALL Film, Video, and Animation Showcase- Boston, MA, USA",
+    "links": [],
+    "year": "2023"
+   },
+   {
+    "text": "EMERGE 15th Anniversary Exhibition at the ICA- Boston, MA, USA",
+    "links": [],
+    "year": "2023"
+   },
+   {
+    "text": "Plunge: Curated Self at Brookline Arts Center- Brookline, MA, USA",
+    "links": [],
+    "year": "2023"
+   },
+   {
+    "text": "School of the Museum of Fine Arts: Renew, Refresh, and Rejuvenate- Boston, MA, USA",
+    "links": [],
+    "year": "2023"
+   },
+   {
+    "text": "School of the Museum of Fine Arts: SPRING Film, Video, and Animation Showcase- Boston, MA, USA",
+    "links": [],
+    "year": "2023"
+   },
+   {
+    "text": "Etobicoke Fashion Show at Innis Townhall Theatre- Toronto, Canada",
+    "links": [
+     {
+      "url": "https://www.youtube.com/watch?v=WA0BbDQ1gqA&ab_channel=ESAContemporaryArt",
+      "label": "Etobicoke Fashion Show"
+     }
+    ],
+    "year": "2022"
+   },
+   {
+    "text": "Art Gallery of Ontario: I AM HERE: Home Movies and Everyday Masterpieces Exhibition- Toronto, Canada",
+    "links": [],
+    "year": "2022"
+   },
+   {
+    "text": "Albright Knox Teens Future Curators- Buffalo, NY, USA",
+    "links": [
+     {
+      "url": "https://www.albrightknox.org/art/exhibitions/presence-absence-2021-ak-teens-future-curators-exhibition",
+      "label": "Albright Knox Teens Future Curators"
+     }
+    ],
+    "year": "2021"
+   },
+   {
+    "text": "LoosenArt: Decontexts- Rome, Italy",
+    "links": [],
+    "year": "2021"
+   },
+   {
+    "text": "Art Gallery of Ontario: Portraits of Resilience Online Exhibition- Toronto, Canada",
+    "links": [],
+    "year": "2021"
+   },
+   {
+    "text": "Systems of Collision, Neilson Park Creative Centre- Toronto, Canada",
+    "links": [],
+    "year": "2021"
+   }
+  ]
+ },
+ {
+  "heading": "Film Festivals",
+  "entries": [
+   {
+    "text": "TIFF Creators on a Wave: Alumni Showcase- Toronto, Canada",
+    "links": [
+     {
+      "url": "https://www.tiff.net/events/creators-on-a-wave",
+      "label": "TIFF Creators on a Wave"
+     }
+    ],
+    "year": "2024"
+   },
+   {
+    "text": "Finalfinalfinalforrealfinal.mov: Film Showcase- Medford, MA, USA",
+    "links": [],
+    "year": "2024"
+   },
+   {
+    "text": "Student World Impact Film Festival- New York, NY, USA",
+    "links": [],
+    "year": "2023"
+   },
+   {
+    "text": "ESA Grad Gala Film Showcase at the Revue Cinema- Toronto, Canada",
+    "links": [],
+    "year": "2022"
+   },
+   {
+    "text": "TIFF Young Creators Showcase- Toronto, Canada",
+    "links": [],
+    "year": "2022"
+   },
+   {
+    "text": "Archer Film Festival (Finalist): Quarantine Edition- Los Angeles, California, USA",
+    "links": [],
+    "year": "2021"
+   },
+   {
+    "text": "Super International Teenager Film Festival- Bucharest, Romania",
+    "links": [],
+    "year": "2021"
+   },
+   {
+    "text": "Philadelphia Youth Film Festival- Philadelphia, PA, USA",
+    "links": [],
+    "year": "2020"
+   }
+  ]
+ },
+ {
+  "heading": "Awards",
+  "entries": [
+   {
+    "text": "Tufts Summer Scholars Research Grant",
+    "links": [],
+    "year": "2024"
+   },
+   {
+    "text": "Edward Cincotti Prize for Video",
+    "links": [],
+    "year": "2024"
+   },
+   {
+    "text": "W.L Gordon James Award- Etobicoke School of the Arts",
+    "links": [],
+    "year": "2022"
+   },
+   {
+    "text": "Shaftesbury Film: Best in Show, Senior",
+    "links": [],
+    "year": "2022"
+   }
+  ]
+ },
+ {
+  "heading": "Publications",
+  "entries": [
+   {
+    "text": "Fall JUMBO Magazine:  From Classroom to Conversation with Jennie Jieun Lee",
+    "links": [],
+    "year": "2024"
+   }
+  ]
+ },
+ {
+  "heading": "Interviews, Press, Media, Artist Talks",
+  "entries": [
+   {
+    "text": "Where Art Meets Technology, Tufts Technology Services Summit, Medford, MA, USA",
+    "links": [],
+    "year": "2026"
+   },
+   {
+    "text": "TIFF Creators on a Wave: Filmmakers Panel, Toronto, Canada",
+    "links": [
+     {
+      "url": "https://www.tiff.net/events/creators-on-a-wave",
+      "label": "2024 TIFF Creators on a Wave"
+     }
+    ],
+    "year": "2024"
+   },
+   {
+    "text": "JUMBO Magazine- Featured Interview w/ Jennie Jieun Lee",
+    "links": [],
+    "year": "2024"
+   },
+   {
+    "text": "Young Creators Co-Lab- In Conversation With Emily Cohn: Host",
+    "links": [
+     {
+      "url": "https://www.imdb.com/name/nm3444477/",
+      "label": "Emily Cohn:"
+     }
+    ],
+    "year": "2022"
+   },
+   {
+    "text": "TIFF Share Her Journey Panelist, Toronto, Canada",
+    "links": [],
+    "year": "2022"
+   },
+   {
+    "text": "CBC KIDS Festival Interview, Toronto, Canada",
+    "links": [
+     {
+      "url": "https://www.cbc.ca/kidsnews/post/meet-the-teens-with-their-own-film-festival",
+      "label": "2022 CBC KIDS"
+     }
+    ],
+    "year": "2022"
+   },
+   {
+    "text": "TIFF Insider’s Event Programmer’s Talk, Toronto, Canada",
+    "links": [],
+    "year": "2021"
+   },
+   {
+    "text": "CTV Your Morning Next Wave Festival Interview",
+    "links": [],
+    "year": "2021"
+   },
+   {
+    "text": "TIFF IG LIVE Conversation with Rachel Sennott: Host",
+    "links": [],
+    "year": "2021"
+   },
+   {
+    "text": "TIFF IG LIVE Conversation with Emma Seligman: Host",
+    "links": [],
+    "year": "2020"
+   },
+   {
+    "text": "CBC Here and Now Live Radio for TIFF Next Wave Interview",
+    "links": [],
+    "year": "2020"
+   }
+  ]
+ }
+]

@@ -1,0 +1,80 @@
+<style>
+  #jy-tab-bar {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    background: #fff;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    padding: 0.5rem 1rem 0;
+    gap: 0;
+    font-family: "IBM Plex Mono", monospace;
+  }
+
+  #jy-tab-bar .jy-tab {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 13px 7px;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    color: rgba(0, 0, 0, 0.38);
+    cursor: pointer;
+    border: 1px solid transparent;
+    border-bottom: none;
+    border-radius: 4px 4px 0 0;
+    background: transparent;
+    transition: color 0.15s, background 0.15s, border-color 0.15s;
+    user-select: none;
+    position: relative;
+    top: 1px;
+    white-space: nowrap;
+  }
+
+  #jy-tab-bar .jy-tab:hover {
+    color: rgba(0, 0, 0, 0.75);
+    background: rgba(0, 0, 0, 0.025);
+  }
+
+  #jy-tab-bar .jy-tab.jy-active {
+    color: rgba(0, 0, 0, 0.75);
+    background: #fff;
+    border-color: rgba(0, 0, 0, 0.12);
+    border-bottom-color: #fff;
+  }
+
+  #D2339014276,
+  #D1092978259,
+  #B0105339941,
+  #W0290005012,
+  #O2204609299,
+  #B1131304046,
+  #E2178636612,
+  #R0595725397,
+  #X3562818978,
+  #I2389691872,
+  #T3027581995,
+  #D3849496633,
+  #E1600556178,
+  #V1808819362 {
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    will-change: opacity, transform;
+  }
+
+  .jy-section-hidden {
+    opacity: 0 !important;
+    transform: translateY(18px) !important;
+  }
+
+  .jy-section-visible {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+  }
+
+  .jy-section-past {
+    opacity: 0.06 !important;
+    transform: translateY(-10px) !important;
+    transition: opacity 0.35s ease, transform 0.35s ease !important;
+  }
+</style>
