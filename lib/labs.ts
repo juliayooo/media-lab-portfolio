@@ -12,6 +12,8 @@ export type Lab = {
   notes: Record<string, string[]>;
   /** Replacement title, date, tools or summary, only where this lab's differs from projects.json. */
   overrides?: Record<string, Partial<Pick<Project, "title" | "dateLabel" | "tools" | "summary">>>;
+  /** Page rows to leave out on this lab's version of a work: any row containing one of these strings. */
+  hideRows?: Record<string, string[]>;
 };
 
 /** The tabs, in header order. Add a lab by adding its file here. */
@@ -28,7 +30,9 @@ const find = (slug: string) => {
 /** A project as this lab shows it. */
 export const labProject = (lab: Lab, slug: string): Project => {
   const p = find(slug);
-  return { ...p, ...lab.overrides?.[slug] };
+  const hide = lab.hideRows?.[slug];
+  const body = hide ? p.body.split("<!-- row -->").filter((row) => !hide.some((h) => row.includes(h))).join("<!-- row -->") : p.body;
+  return { ...p, ...lab.overrides?.[slug], body };
 };
 
 export const labSlugs = (lab: Lab) => lab.categories.flatMap((c) => c.groups.flatMap((g) => g.works));

@@ -23,7 +23,12 @@ const futureSketches: Lab = {
     },
     djm: { summary: "An AI-less chatbot created for Big Data, the Self and Social Platforms." },
   },
+  // The doc's Educational Design page ends after the breadboard workshop.
+  hideRows: { edu: ["USER EXPERIENCE EVALUATION"] },
   notes: {
+    "musical-interactive": [
+      "Tasked with building an interactive installation for all ages to show the breadth of the curriculum in the Creative Technology Studio, I collaborated with 2 team members to create this child-friendly musical interactive installation. I used ESP32 controllers and low cost materials to create a \"deck\", mixing the pirate Gorillaz theme with the musical controls. Each sensor ran a different layer of the track, with the wheel's rotation controlling speed. Goal was building a tactile and interactive piece that demonstrated the studio's curriculum in Design, Coding, Physical Computing and Interactive Media.",
+    ],
     polaroid: [
       "AI has totally taken over photo retouching and retouched images make up the fabric of online personas, which are quickly turning synonymous with our general personas. I wanted to implement a type of facetuning that was purely pixel editing and guess-timation. I created this piece because I was so interested in our human infatuation with creating and recreating images of ourselves. It was as popular of an engagement as I expected, and people of all ages enjoyed seeing photos of themselves printed physically and in real time, whether or not they truly realized their image had been altered.",
       "When we constantly generate and regenerate images of ourselves, I always wondered when that image loses its realness. This camera captures images, edits them, prints them out, then viewers photographed and edited and published those images. The thermal images fade over time. I see this life cycle as representative of the online identity, which, I believe, are real parts of us.",

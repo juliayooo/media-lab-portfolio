@@ -197,9 +197,9 @@
   "covers": [
    "/media/EBIENAIME_0K1A0176.jpg"
   ],
-  "summary": "A Gorillaz-themed live musical interactive built from scratch with two collaborators: a DJ deck whose ESP32-powered switches, button, compass, distance sensor and pirate wheel each play one layer of “On Melancholy Hill”.",
-  "materials": "ESP32, PLA, components",
-  "tools": "Rhino3D · Arduino · C++ · HTML · JavaScript",
+  "summary": "Built a Gorillaz-themed live musical interactive from scratch with two collaborators.",
+  "materials": "Workshops & interactive builds",
+  "tools": "HTML · JavaScript · Arduino · Rhino3D, PLA, SLA, Sensors",
   "year": 2026,
   "cover": "/media/EBIENAIME_0K1A0176.jpg",
   "body": "<!-- row -->\n\n<!-- column span=2 -->\nJULY 2026  \nMUSICAL  \n INTERACTIVE  \n [Github](https://github.com/Artists-for-Humanity/Mentor-Interactive)  \n\n<!-- column span=3 -->\nBuilt a Gorillaz-themed live musical interactive from scratch with two collaborators.  \n  \n Fabricated a DJ deck fitted with ESP32-powered interactions, each of which triggered one layer of “On Melancholy Hill” by Gorillaz.  \n Switches controlled beats, a button controlled vocals, a compass controlled synth, and distance controlled the bassline. A pirate wheel controlled speed.  \n  \n A big hit at the BIG SUMMER SHOW.  \n\n<!-- column span=2 -->\nHTML, JavaScript, C++, Arduino  \n Rhino3D, PLA, Components  \n\n<!-- column span=2 -->\n\n![EBIENAIME_0K1A0176.jpg](/media/EBIENAIME_0K1A0176.jpg)\n\n<!-- column span=3 -->\n\n![IMG_2823.JPG](/media/IMG_2823.JPG)\n\n<!-- row -->\n\n<!-- column span=auto -->\n\n![TMMNGUYEN_055A5724.jpg](/media/TMMNGUYEN_055A5724.jpg)\n\n<!-- column span=auto -->\n\n![TMMNGUYEN_055A5728.jpg](/media/TMMNGUYEN_055A5728.jpg)\n"
