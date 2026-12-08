@@ -52,7 +52,7 @@ export default async function LabPage({ params }: Props) {
                       {g.still && (
                         <figure className="lab-still">
                           <Image src={g.still.src} alt={g.still.alt} width={1400} height={1400} sizes="(max-width: 800px) 100vw, 40vw" data-full={g.still.src} />
-                          <figcaption className="mono muted">3D model</figcaption>
+                          <figcaption className="mono muted">RHINO RENDER</figcaption>
                         </figure>
                       )}
                     </div>

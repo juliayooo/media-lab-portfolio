@@ -35,7 +35,7 @@ export default function ProjectPage({ p, note }: { p: Project; note?: { label: s
           {still && (
             <figure className="model-still">
               <Image src={still} alt={`3D model of ${p.title}`} width={1400} height={1232} sizes="(max-width: 800px) 100vw, 40vw" />
-              <figcaption className="mono muted">3D model</figcaption>
+              <figcaption className="mono muted">RHINO RENDER</figcaption>
             </figure>
           )}
           <dl className="spec mono">
