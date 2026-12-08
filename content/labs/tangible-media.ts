@@ -27,7 +27,7 @@ const tangibleMedia: Lab = {
       ],
     },
     { title: "Research", groups: [{ works: ["video-installation", "cassi"] }] },
-    { title: "Professional Work", groups: [{ works: ["edu"] }] },
+    { title: "Professional Work", groups: [{ works: ["edu", "musical-interactive"] }] },
   ],
   notes: {
     polaroid: [

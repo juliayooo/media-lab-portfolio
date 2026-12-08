@@ -1697,6 +1697,17 @@ export const WORK_MODELS: Record<string, () => React.ReactElement> = {
       <Projection src="/scene/tex/still-theyll.jpg" index={0} w={110.7} h={58.7} position={[361.5, 41.6, -37.55]} />
     </group>
   ),
+  "musical-interactive": () => (
+    <group>
+      <Surfaced name="control-table" kind="wood" />
+      <Solid name="deck-wheel" color="#eadfc6" roughness={0.55} />
+      <Solid name="deck-compass" color="#8f9296" roughness={0.35} metalness={0.6} />
+      <Solid name="deck-sensor" color="#2556a6" roughness={0.45} />
+      <Solid name="deck-button" color="#e4411c" roughness={0.3} />
+      <Solid name="deck-switch-bases" color="#1c1c1e" roughness={0.5} />
+      <Solid name="deck-switches" color="#ece7da" roughness={0.45} />
+    </group>
+  ),
   edu: () => (
     <group>
       <Surfaced name="breadboard-table" kind="wood" />

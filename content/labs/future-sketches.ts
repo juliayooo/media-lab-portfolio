@@ -6,7 +6,7 @@ const futureSketches: Lab = {
   name: "Future Sketches",
   lead: "Drawing from my artistic practice to build creative educational experiences has been a thoroughly rewarding experience, and I would be excited to try to develop parts of my own artistic process into solidified, open source and usable tools for creativity and learning.",
   categories: [
-    { title: "Tools for Creativity & Learning", groups: [{ works: ["edu", "web"] }] },
+    { title: "Workshops", groups: [{ works: ["edu", "musical-interactive"] }] },
     { title: "Open-Source Experiments", groups: [{ works: ["cassi", "djm", "gameboy"] }] },
     { title: "Installations", groups: [{ works: ["polaroid", "landline", "rock-and-log"] }] },
   ],
@@ -38,7 +38,6 @@ const futureSketches: Lab = {
       "AI and screen fatigue was plaguing teen coders in the Creative Technology studio. I wanted to incorporate something physical that AI couldn't do for them and create an activity that equalized all skill levels.",
       "I developed this physical computing workshop that taught teens about the basics of current, microcontrollers, debounce, and the way that information is stored and processed by hardware. They were able to incorporate their personal interests in personalities in the images they chose. The total cost of the activity was $18/student and encouraged collaboration. This was the first introduction of physical computing into the studio.",
     ],
-    web: ["I build for web for non-technical users by creating Google Sheets backends."],
   },
 };
 
