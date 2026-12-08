@@ -23,7 +23,7 @@ export default function ProjectPage({ p, note }: { p: Project; note?: { label: s
         <h1 className="display">{p.title}</h1>
         <div className="project-intro">
           <div className="project-text">
-            <p className="lead">{p.summary}</p>
+            {p.summary.split(/\n\s*\n/).map((para, i) => <p key={i} className="lead">{para}</p>)}
             {note && (
               <section className="lab-note" aria-label={`${note.label} statement`}>
                 <h2 className="eyebrow mono">{note.label}</h2>

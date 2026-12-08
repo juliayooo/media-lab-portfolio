@@ -25,7 +25,7 @@ const tangibleMedia: Lab = {
         { works: ["say-it-back", "theyll-definitely-remember"] },
       ],
     },
-    { title: "Research", groups: [{ works: ["video-installation", "cassi"] }] },
+    { title: "Research", groups: [{ works: ["diseuse", "cassi"] }] },
     { title: "Professional Work", groups: [{ works: ["edu", "musical-interactive"] }] },
   ],
   notes: {
@@ -47,6 +47,9 @@ const tangibleMedia: Lab = {
       "HAPPY TO SEE ME is a finger that wags when it sees someone enter.",
       "ORIENTATION LOCK is a frame whose image always stays upright, like the orientation on a Facetime call or photo.",
       "I was thinking about how we commemorate and long for others in our interactions with technology. I wanted to play on our willingness to give up data by visualizing and creating tactile representations of this biometric data and the technology that becomes voyeur to our human relationships.",
+    ],
+    diseuse: [
+      "This was the project created as part of my research project titled “The End of Exile: Exploring the Life and Work of Theresa Hak Kyung Cha and her Impact on Korean American Women today” supervised by Jennie Jieun Lee. Like my grandparents, Cha left Korea before the “Miracle on the Han River”, and she was killed in 1982. My research focused on using new technology to place Cha’s work in today’s context, with help from archival research at the Berkeley Art Museum and Pacific Film Archive (BAMPFA) and interviews with leading Korean American scholars including Grace M. Cho and Cathy Park Hong. This culminated in a 4-channel interactive video installation shown at the SMFA Mission Hill Gallery. The audience experiences a story about migration, identity development and cultural transformation through a 9-minute multi-media animated story. This project showed me how prominent the longing for a past we were not a part of was among Korean women and how technological experiences could help place us there.",
     ],
     cassi: ["I was thinking about loneliness and wondered how closely I could train a machine to learn my preferences."],
   },

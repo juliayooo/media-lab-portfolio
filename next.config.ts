@@ -47,6 +47,9 @@ const nextConfig: NextConfig = {
     const to = (slug: string) => (inLab.has(slug) ? `/tangible-media/${slug}` : "/tangible-media");
     return [
       ...projects.flatMap((p) => [`/${p.slug}`, `/art/${p.slug}`, `/professional/${p.slug}`].map((source) => ({ source, destination: to(p.slug), permanent: false }))),
+      { source: "/tangible-media/video-installation", destination: "/tangible-media/diseuse", permanent: false },
+      { source: "/video-installation", destination: "/tangible-media/diseuse", permanent: false },
+      { source: "/art/video-installation", destination: "/tangible-media/diseuse", permanent: false },
       { source: "/art", destination: "/tangible-media", permanent: false },
       { source: "/professional", destination: "/tangible-media", permanent: false },
       { source: "/information", destination: "/about", permanent: false },

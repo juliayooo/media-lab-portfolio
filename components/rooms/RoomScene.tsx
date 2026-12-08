@@ -1689,7 +1689,7 @@ export const WORK_MODELS: Record<string, () => React.ReactElement> = {
     </group>
   ),
   cassi: () => <Cassi />,
-  "video-installation": () => (
+  diseuse: () => (
     <group>
       <OceanFloor position={[515.5, 1.04, 5.5]} w={135} d={93} />
       <Projection src="/scene/tex/still-exist.jpg" index={0} w={92} h={52} position={[443, 36, 2.3]} rotation={[0, Math.PI / 2, 0]} />
