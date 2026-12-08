@@ -1,4 +1,4 @@
-// Writes one Markdown doc per lab tab (../TANGIBLEMEDIAPROJS.md, ../FUTURESKETCHESPROJS.md) from the site's own
+// Writes one Markdown doc per lab tab (../TANGIBLEMEDIAPROJS.md, ../FUTURESKETCHESPROJS.md), and ../ABOUTCV.md, from the site's own
 // content, so the docs always match what the site shows. Run from the project folder: node scripts/build-lab-docs.mjs
 // Edit the site (content/labs/*.ts, content/projects.json), then run this; or edit a doc and ask for the site to be updated.
 import fs from "node:fs";
@@ -123,6 +123,7 @@ for (const lab of labs) {
         lines.push(`### ${g.title}`, "");
         if (g.intro) lines.push(...g.intro.flatMap((p) => [p, ""]));
         if (g.photos) lines.push("Installation photos:", "", ...g.photos.map((ph) => `- Image: \`${file(ph.src)}\``), "");
+        if (g.still) lines.push(`3D model still (beside the photos): \`${g.still.src.slice(1)}\``, "");
       }
       for (const slug of g.works) lines.push(work(lab, slug));
     }
@@ -130,4 +131,68 @@ for (const lab of labs) {
   const out = OUT[lab.slug] ?? `../${lab.slug.toUpperCase().replace(/-/g, "")}PROJS.md`;
   fs.writeFileSync(out, lines.join("\n").replace(/\n{3,}/g, "\n\n"));
   console.log("wrote", out);
+}
+
+// ---------- About & CV ----------
+{
+  const pages = JSON.parse(fs.readFileSync("content/pages.json", "utf8"));
+  const cv = JSON.parse(fs.readFileSync("content/cv.json", "utf8"));
+  const skills = new Function(
+    fs.readFileSync("content/skills.ts", "utf8").replace(/^export const SKILLS:[^=]*=/m, "const SKILLS =") + "\nreturn SKILLS;",
+  )();
+  // Same reading of the bio as aboutBio() in lib/content.ts.
+  const col = pages.information.split(/<!-- column span=6 -->/)[1]?.split(/<!-- column/)[0] ?? "";
+  const bio = col.split(/\n\s*\n|  \n\s*  \n/).map((p) => p.replace(/\s*\n\s*/g, " ").replace(/\s+/g, " ").trim()).filter(Boolean);
+  const about = fs.readFileSync("components/AboutContent.tsx", "utf8");
+  const images = [...about.matchAll(/\{ src: "([^"]+)", alt: "([^"]*)"(?:, caption: "([^"]*)")? \}/g)];
+  const site = fs.readFileSync("lib/content.ts", "utf8");
+  const resume = site.match(/resume: "([^"]+)"/)?.[1];
+  const socials = [...site.matchAll(/\{ label: "([^"]+)", url: "([^"]+)" \}/g)];
+
+  const lines = [
+    "# About & CV",
+    "",
+    "The About (/about) and CV (/cv) pages of the application site. This doc mirrors the site.",
+    "",
+    "---",
+    "",
+    "## About",
+    "",
+    "### Bio",
+    "",
+    ...bio.flatMap((p) => [p, ""]),
+    "### Skills & technologies",
+    "",
+    ...skills.map((g) => `- **${g.area}:** ${g.items.join(" · ")}`),
+    "",
+    "### Images (under the skills)",
+    "",
+    ...images.map(([, src, alt, cap]) => `- Image: \`${file(src)}\` (${alt}${cap ? `; caption: ${cap}` : ""})`),
+    "",
+    "### Links (in the header)",
+    "",
+    ...socials.map(([, label, url]) => `- ${label}: ${url}`),
+    "",
+    "---",
+    "",
+    "## CV",
+    "",
+    `Resume download (top of the CV page): \`${resume ? file(resume) : "none"}\``,
+    "",
+  ];
+  for (const sec of cv) {
+    lines.push(`### ${sec.heading.replace("Exhibition", "Exhibitions")}`, "");
+    for (const e of sec.entries) {
+      const i = e.text.lastIndexOf("- ");
+      const [title, where] = i > 0 ? [e.text.slice(0, i).trim(), e.text.slice(i + 2).trim()] : [e.text, ""];
+      const link = e.links.find((l) => !/^\d{4}$/.test(l.label));
+      lines.push(`- **${e.year ?? ""}** — ${link ? `[${title}](${link.url})` : title}${where ? ` · ${where}` : ""}`);
+      if (e.detail) lines.push(`  - ${e.detail}`);
+      for (const b of e.bullets ?? []) lines.push(`  - ${b}`);
+      if (e.skills) lines.push(`  - *Skills and technologies: ${e.skills}*`);
+    }
+    lines.push("");
+  }
+  fs.writeFileSync("../ABOUTCV.md", lines.join("\n").replace(/\n{3,}/g, "\n\n"));
+  console.log("wrote ../ABOUTCV.md");
 }

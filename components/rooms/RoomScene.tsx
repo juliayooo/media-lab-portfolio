@@ -105,7 +105,12 @@ const useShared = () => useContext(Ctx)!;
  * A clickable work. Works only respond while you're in their room.
  * A project shown on several objects gives each extra object a `spot`, so the camera zooms to the one clicked.
  */
-function Work({ slug, spot, room, tag, frame, face, children }: { slug: string; spot?: string; room: RoomId; tag: V3; frame?: [number, number, number, number]; face?: V3; children: React.ReactNode }) {
+type WorkProps = { slug: string; spot?: string; room: RoomId; tag: V3; frame?: [number, number, number, number]; face?: V3; children: React.ReactNode };
+/** Outside the house (a still of a room on its own) a work is just its objects. */
+function Work(props: WorkProps) {
+  return useContext(Ctx) ? <HouseWork {...props} /> : <group>{props.children}</group>;
+}
+function HouseWork({ slug, spot, room, tag, frame, face, children }: WorkProps) {
   const s = useShared();
   const group = useRef<THREE.Group>(null!);
   const frames = s.frames;
@@ -1715,3 +1720,21 @@ export const WORK_MODELS: Record<string, () => React.ReactElement> = {
     </group>
   ),
 };
+
+/** The whole Halmoni room on its own (walls, floor, furniture and works), for a still of the installation. */
+export function HalmoniRoom() {
+  const floor = T.paintedFloor();
+  const part = useParts();
+  const source = part("walls-sculptural");
+  const f = useMemo(() => {
+    const box = trimFront(thinWalls(source), FRONT.sculptural).boundingBox!;
+    return { x: (box.min.x + box.max.x) / 2, z: (box.min.z + box.max.z) / 2, w: box.max.x - box.min.x, d: box.max.z - box.min.z };
+  }, [source]);
+  return (
+    <group>
+      <Floor {...f} room="sculptural" map={floor} />
+      <Wall name="walls-sculptural" front={FRONT.sculptural} look={LOOK.sculptural.wall} />
+      <SculpturalRoom />
+    </group>
+  );
+}

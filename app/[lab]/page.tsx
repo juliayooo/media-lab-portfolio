@@ -43,12 +43,18 @@ export default async function LabPage({ params }: Props) {
                     {g.intro && <div className="lab-group-intro">{g.intro.map((p, i) => <p key={i}>{p}</p>)}</div>}
                   </div>
                 )}
-                {g.photos && (
+                {(g.photos || g.still) && (
                   <Lightbox>
                     <div className="lab-photos c-zoom">
-                      {g.photos.map((ph, i) => (
-                        <Image key={ph.src} src={ph.src} alt={ph.alt} width={2400} height={1600} sizes="(max-width: 800px) 100vw, 50vw" data-full={ph.src} priority={i === 0} />
+                      {g.photos?.map((ph, i) => (
+                        <Image key={ph.src} src={ph.src} alt={ph.alt} width={2400} height={1600} sizes="(max-width: 800px) 100vw, 60vw" data-full={ph.src} priority={i === 0} />
                       ))}
+                      {g.still && (
+                        <figure className="lab-still">
+                          <Image src={g.still.src} alt={g.still.alt} width={1400} height={1400} sizes="(max-width: 800px) 100vw, 40vw" data-full={g.still.src} />
+                          <figcaption className="mono muted">3D model</figcaption>
+                        </figure>
+                      )}
                     </div>
                   </Lightbox>
                 )}

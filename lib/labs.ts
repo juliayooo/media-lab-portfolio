@@ -7,7 +7,7 @@ export type Lab = {
   slug: string;
   name: string;
   lead?: string;
-  categories: { title: string; groups: { title?: string; intro?: string[]; photos?: { src: string; alt: string }[]; works: string[] }[] }[];
+  categories: { title: string; groups: { title?: string; intro?: string[]; photos?: { src: string; alt: string }[]; still?: { src: string; alt: string }; works: string[] }[] }[];
   /** Paragraphs written for this lab, shown under the work's summary. */
   notes: Record<string, string[]>;
   /** Replacement title, date, tools or summary, only where this lab's differs from projects.json. */
