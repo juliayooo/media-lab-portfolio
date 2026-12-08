@@ -46,7 +46,7 @@ const tangibleMedia: Lab = {
       "TOUCH ID is a phone that vibrates to the rhythm of one hour of my heart rate data collected from Apple Watch.",
       "HAPPY TO SEE ME is a finger that wags when it sees someone enter.",
       "ORIENTATION LOCK is a frame whose image always stays upright, like the orientation on a Facetime call or photo.",
-      "I was thinking about how we commemorate and long for others in our interactions with technology.",
+      "I was thinking about how we commemorate and long for others in our interactions with technology. I wanted to play on our willingness to give up data by visualizing and creating tactile representations of this biometric data and the technology that becomes voyeur to our human relationships.",
     ],
     cassi: ["I was thinking about loneliness and wondered how closely I could train a machine to learn my preferences."],
   },
