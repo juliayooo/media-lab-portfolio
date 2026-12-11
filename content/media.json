@@ -370,5 +370,29 @@
  "/media/IMG_0513.JPG": {
   "w": 2048,
   "h": 2048
+ },
+ "/media/diseuse-visitors-1.jpg": {
+  "w": 2400,
+  "h": 2280
+ },
+ "/media/diseuse-visitors-2.jpg": {
+  "w": 2400,
+  "h": 1800
+ },
+ "/media/diseuse-visitors-3.jpg": {
+  "w": 1800,
+  "h": 2400
+ },
+ "/media/halmoni-visitor.jpg": {
+  "w": 1800,
+  "h": 2400
+ },
+ "/media/halmoni-visitors-rug.jpg": {
+  "w": 2400,
+  "h": 1800
+ },
+ "/media/halmoni-visitors-landline.jpg": {
+  "w": 1042,
+  "h": 782
  }
 }
