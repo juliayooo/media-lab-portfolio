@@ -20,50 +20,59 @@
     "heading": "Technical Experience",
     "entries": [
       {
-        "year": "2026–Present",
+        "year": "May 2026–Dec 2026",
+        "text": "Assistant Studio Manager, Media Arts- School of the Museum of Fine Arts",
+        "links": [],
+        "bullets": [
+          "Technical assistance for the Media Arts department, helping to oversee multi-channel video, the AV DMX lighting grid, animation studio, 16mm editing suite, color grading suite, animation projects suite, sound studio and recording booth.",
+          "Electronics equipment, XR/VR equipment and software management."
+        ]
+      },
+      {
+        "year": "May 2026–Sep 2026",
         "text": "Creative Technology Design Assistant- Artists for Humanity",
         "links": [],
         "bullets": [
-          "Working collaboratively with the Creative Technology Studio Team on UX/UI systems, information architectures, and development of client-commissioned website projects.",
-          "Research, design, execution and QA of interactive installations, websites, and data visualizations.",
-          "Support teen skill-building and integration into client and personal projects through ticket-based project management.",
+          "Collaborate on UX/UI systems and information architectures, as well as development of client-commissioned website builds.",
           "Contribute to curriculum design for the Creative Technology Studio's program, focusing on STEAM skills based in coding, robotics and digital media.",
+          "Research, design and execute interactive media installations for organizational events.",
+          "Manage teen projects and deadlines for shows, sales and commissions.",
+          "Help participants prepare for careers as artists and developers by teaching concepts of design, coding, self-marketing, planning and educational support.",
           "Mentoring participants working across design (Figma, Motion), web (HTML, React, JavaScript, APIs, stack architecture), game design (Unity, Blender), and robotics (Arduino, C++)."
         ],
         "skills": "Figma, TouchDesigner, Adobe Creative Suite, Blender, JavaScript, HTML, React"
       },
       {
-        "year": "2026–Present",
+        "year": "Jan 2026–Aug 2026",
         "text": "Teaching Assistant, Theory of Computation- Tufts University",
         "links": [],
         "bullets": [
-          "CS170/MATH191 Theory of Computation under Professors Megan Monroe and Andrew Winslow: models of computing, languages and grammars through formal proofs and machine design.",
-          "Grading, office-hours tutoring, weekly recitation sections, and exam review sessions.",
-          "Feedback on teaching and testing materials to support student learning and maintain academic integrity."
+          "Teaching Assistant for CS170/MATH191 Theory of Computation, focused on models of computing, languages and grammars, and language equivalence theorems, through formal proofs and machine design.",
+          "Marking assignments, hosting office hours for tutoring, leading weekly recitation sections, and hosting exam review sessions."
         ],
         "skills": "LaTeX, Educational Design, Logic, Computation Theory"
       },
       {
-        "year": "2025–2026",
+        "year": "Jun 2025–May 2026",
         "text": "Research and Evaluation Specialist- Artists for Humanity",
         "links": [],
         "bullets": [
-          "Organizational Salesforce CRM administration, IT and user support.",
-          "Co-administered an interdepartmental Salesforce data integrity project, instructing and deploying a team towards the systematic and safe removal of over 10,000 duplicate contact records.",
+          "Organizational Salesforce CRM administration and digital systems solutions.",
+          "Co-administered an interdepartmental Salesforce data integrity project, resulting in the systematic and safe removal of over 10,000 duplicate contact records.",
           "Administered NSC data requests to retrieve and validate organizational data supporting confirmation of a six-figure private operating grant.",
-          "Combined 5+ years of multi-source data and restructured the internal data hierarchy for 2,000+ unique student/college enrolments, for more efficient and accurate metrics for Finance, Grants and Development.",
-          "Managed organization-wide database maintenance, including survey administration, UX customization, data analysis, and visualization to support program outcome evaluation and internal reporting."
+          "Post-secondary alumni data overhaul: combined 5+ years of multi-source data and restructured the internal data hierarchy for 2,000+ unique student/college enrolments, for more efficient and accurate reporting for Grants and Development.",
+          "Managed organization-wide database maintenance, including survey administration, user interface and experience editing, data analysis, and visualization to support program evaluation and internal reporting."
         ],
         "skills": "Salesforce, Python, Pandas, Excel, Looker Studio, D3.js, R, LaTeX"
       },
       {
-        "year": "2025–2026",
+        "year": "Sep 2025–May 2026",
         "text": "Full Stack Developer, Food For Free- JumboCode",
         "links": [],
         "bullets": [
+          "Built a CRM-connected, user-authenticated portal for clients of Food for Free's food distribution services.",
           "Working with a team of 12 developers to provide free custom software to non-profits, pro bono.",
-          "Organizing developers and ticket allocation with project leads and designers, based on individual strengths.",
-          "Developed and delivered an automated, user-authenticated portal for Food for Free's partners, providing access to information and statistics."
+          "Organizing developers and ticket allocation with project leads and designers, based on individual strengths."
         ],
         "skills": "HTML, React, Vercel, Figma"
       }
@@ -73,15 +82,15 @@
     "heading": "Additional Experience",
     "entries": [
       {
-        "year": "2026–Present",
-        "text": "Media Arts Studio Technician- School of the Museum of Fine Arts",
+        "year": "Dec 2024–Present",
+        "text": "Design Consultant, Software Developer, Freelance- Boston, MA, USA (Remote)",
         "links": [],
         "bullets": [
-          "Maintenance, studio improvement and equipment technician for the Media Arts department.",
-          "Redesigning studio/classroom layout and inventory arrangements to optimize space and materials for instruction and learning.",
-          "Troubleshooting and researching high-traffic equipment and resources, and creating related instructional materials for students.",
-          "Electric component and A/V equipment testing and evaluation."
-        ]
+          "Graphic design and web development: build web applications end-to-end for independent businesses, organizations, non-profits and firms, from initial concept to launch.",
+          "Create, edit and manage digital assets, CMS, UX, branding and logos tailored to specific client needs.",
+          "Past clients include TONTON Matcha and Coffee, Warren Hanson (artist), the Law Office of Jennifer Padnick, and the Tufts Asian American Center."
+        ],
+        "skills": "Adobe Creative Suite, Figma"
       },
       {
         "year": "2024",
@@ -96,16 +105,16 @@
         ]
       },
       {
-        "year": "2023–2026",
+        "year": "Sep 2023–May 2026",
         "text": "Undergraduate Programming Intern- Tufts Asian American Center",
         "links": [],
         "bullets": [
-          "Event planning and coordination bridging the SMFA and Tufts Asian American communities.",
-          "Curation and organization of the annual AAC Art Show and other educational events.",
-          "Daily operations of the center: greeting and touring guests and maintaining alumni relationships.",
-          "Advocacy, education and resources for Asian and Asian American students.",
-          "Designing graphics, logos, and merchandise for the center."
-        ]
+          "Introduced the Asian American Center Short Film Festival.",
+          "Curating and organizing biannual cross-campus SMFA × AAC event programming for Asian American members of the Tufts and SMFA academic communities.",
+          "Curation and organization of the annual AAC Art Show and various other educational events.",
+          "Daily operations of the center: greeting and touring guests and maintaining alumni relationships."
+        ],
+        "skills": "Adobe Creative Suite, Content Curation"
       }
     ]
   },

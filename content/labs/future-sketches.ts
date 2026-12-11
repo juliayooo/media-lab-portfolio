@@ -1,10 +1,12 @@
 import type { Lab } from "@/lib/labs";
+import { VISITORS as V } from "./visitors";
 
 /** Future Sketches, from FUTURESKETCHESPROJS.md. Works are listed by slug (see content/projects.json). */
 const futureSketches: Lab = {
   slug: "future-sketches",
   name: "Future Sketches",
   lead: "Drawing from my artistic practice to build creative educational experiences has been a thoroughly rewarding experience, and I would be excited to try to develop parts of my own artistic process into solidified, open source and usable tools for creativity and learning.",
+  visitors: [V.galleryTeens, V.galleryVisitor, V.galleryHands, V.musicalKids, V.musicalPlayer, V.polaroid, V.rockAndLog, V.halmoniRoom, V.halmoniFloor],
   categories: [
     { title: "Workshops", groups: [{ works: ["edu", "musical-interactive"] }] },
     { title: "Open-Source Experiments", groups: [{ works: ["cassi", "djm", "gameboy"] }] },

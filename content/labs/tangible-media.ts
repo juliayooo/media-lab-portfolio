@@ -1,10 +1,12 @@
 import type { Lab } from "@/lib/labs";
+import { VISITORS as V } from "./visitors";
 
 /** Tangible Media, from TANGIBLEMEDIAPROJS.md. Works are listed by slug (see content/projects.json). */
 const tangibleMedia: Lab = {
   slug: "tangible-media",
   name: "Tangible Media",
   lead: "Objects, rooms and machines that make data, memory and intelligence something you can hold, talk to and stand inside.",
+  visitors: [V.halmoniRoom, V.halmoniCrowd, V.halmoniFloor, V.halmoniLandline, V.halmoniRug, V.polaroid, V.rockAndLog, V.diseuseInside, V.diseuseCrowd, V.musicalKids, V.galleryVisitor],
   categories: [
     {
       title: "Art & Design Work",

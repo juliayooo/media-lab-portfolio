@@ -31,7 +31,7 @@ export default function Header() {
 
   return (
     <header ref={header} className={`site-header${open ? " menu-open" : ""}`}>
-      <Link href={`/${LABS[0].slug}`} className="brand" aria-label="Julia Yoo, home" onClick={() => setOpen(false)}>JULIA YOO</Link>
+      <Link href="/" className="brand" aria-label="Julia Yoo, home" onClick={() => setOpen(false)}>JULIA YOO</Link>
       <button className="nav-toggle mono" aria-expanded={open} aria-controls="site-nav" onClick={() => setOpen((o) => !o)}>
         {open ? "Close" : "Menu"}
       </button>

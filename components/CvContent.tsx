@@ -1,4 +1,4 @@
-import { cv, SITE } from "@/lib/content";
+import { cv } from "@/lib/content";
 
 // "Title- City, Country" → ["Title", "City, Country"]
 function split(text: string) {
@@ -10,7 +10,7 @@ function split(text: string) {
 export default function CvContent({ id }: { id?: string }) {
   return (
     <div className="page cv-page" id={id}>
-      <header className="cv-head"><h1 className="display">CV</h1><p className="mono cv-resume"><a href={SITE.resume} target="_blank" rel="noreferrer">Download resume (PDF) ↗</a></p></header>
+      <header className="cv-head"><h1 className="display">CV</h1></header>
       {cv.map((sec) => (
         <section key={sec.heading} className="cv-section">
           <h2 className="mono">{sec.heading.replace("Exhibition", "Exhibitions")}</h2>
