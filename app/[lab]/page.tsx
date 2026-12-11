@@ -22,7 +22,6 @@ export default async function LabPage({ params }: Props) {
   return (
     <div className="page lab-page">
       <header className="page-head">
-        <span className="eyebrow eyebrow-plain mono">MIT Media Lab — {lab.name}</span>
         <hgroup className="lab-title">
           <p className="lab-kicker">Selected works for</p>
           <h1 className="display" style={{ fontSize: "var(--fs-display)" }}>{lab.name}</h1>
@@ -36,7 +35,7 @@ export default async function LabPage({ params }: Props) {
             <div className="visitor-strip c-zoom">
               {lab.visitors.map((v, i) => (
                 <Image key={v.src} src={v.src} alt={v.alt} width={v.w} height={v.h} sizes="(max-width: 800px) 80vw, 40vw"
-                  data-full={v.src} data-credit={v.credit} priority={i < 2} />
+                  data-full={v.src} data-credit={v.credit} priority={i < 2} unoptimized={v.src.endsWith(".gif")} />
               ))}
             </div>
           </Lightbox>

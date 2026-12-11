@@ -12,6 +12,8 @@ export const VISITORS = {
   diseuseInside: { src: "/media/diseuse-visitors-1.jpg", alt: "DISEUSE: two visitors inside the projected installation", w: 2400, h: 2280 },
   diseuseCrowd: { src: "/media/diseuse-visitors-2.jpg", alt: "DISEUSE: an audience watches the four-channel projection", w: 2400, h: 1800 },
   diseuseRoom: { src: "/media/diseuse-visitors-3.jpg", alt: "DISEUSE: visitors stand and sit in the darkened gallery", w: 1800, h: 2400 },
+  theyllRememberTiff: { src: "/media/theyll-remember-tiff.jpg", alt: "They'll definitely remember your efforts projected at TIFF Lightbox, with visitors on the floors below", w: 2400, h: 1800 },
+  theyllRememberGrab: { src: "/media/theyll-remember-filmgrab.gif", alt: "Film grab from They'll definitely remember your efforts", w: 392, h: 220 },
   galleryTeens: { src: "/media/JBARRET_1H8A5486.jpg", alt: "Teens try the breadboard photo gallery", w: 1333, h: 2000, credit: "Photo courtesy J. Barrett" },
   galleryVisitor: { src: "/media/LOSMAN_1I8A0426.jpg", alt: "A visitor presses a button on the breadboard photo gallery", w: 1333, h: 2000, credit: "Photo courtesy L. Osman" },
   galleryHands: { src: "/media/LOSMAN_1I8A0466.jpg", alt: "Visitors press the buttons on the breadboard photo gallery", w: 2000, h: 1334, credit: "Photo courtesy L. Osman" },
