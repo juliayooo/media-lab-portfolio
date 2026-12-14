@@ -248,7 +248,6 @@ else {
   const about = fs.readFileSync("components/AboutContent.tsx", "utf8");
   const images = [...about.matchAll(/\{ src: "([^"]+)", alt: "([^"]*)"(?:, caption: "([^"]*)")? \}/g)];
   const site = fs.readFileSync("lib/content.ts", "utf8");
-  const resume = site.match(/resume: "([^"]+)"/)?.[1];
   const socials = [...site.matchAll(/\{ label: "([^"]+)", url: "([^"]+)" \}/g)];
 
   const lines = [
@@ -279,7 +278,7 @@ else {
     "",
     "## CV",
     "",
-    `Resume download (top of the CV page): \`${resume ? file(resume) : "none"}\``,
+    
     "",
   ];
   for (const sec of cv) {

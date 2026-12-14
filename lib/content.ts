@@ -54,7 +54,6 @@ export const SITE = {
     { label: "LinkedIn", url: "https://www.linkedin.com/in/julia-yoo-92a7282b5/" },
     { label: "GitHub", url: "https://github.com/juliayooo" },
   ],
-  resume: "/media/Julia-Yoo-Resume-2026.pdf",
 };
 
 /** Bio paragraphs from the Cargo "Information" page (the span=6 column). */
