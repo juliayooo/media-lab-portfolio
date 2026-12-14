@@ -4,7 +4,7 @@ import mediaJson from "@/content/media.json";
 import cvJson from "@/content/cv.json";
 
 export type Section = "art" | "professional";
-export type Group = "installation" | "earlier" | "education" | "web" | "design";
+export type Group = "installation" | "earlier" | "education" | "web" | "design" | "research";
 
 export type Project = {
   slug: string;
@@ -37,6 +37,7 @@ export const GROUP_LABEL: Record<Group, string> = {
   education: "Education",
   web: "Web / Info design",
   design: "Copy / Logo design",
+  research: "Research",
 };
 
 export const href = (p: Pick<Project, "section" | "slug">) => `/${p.section}/${p.slug}`;

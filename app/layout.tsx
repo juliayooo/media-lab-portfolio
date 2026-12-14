@@ -5,6 +5,8 @@ import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import ScrollMemory from "@/components/ScrollMemory";
+import { LABS } from "@/lib/labs";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -21,6 +23,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${GeistSans.variable} ${GeistMono.variable}`}>
       <body>
+        <ScrollMemory indexPaths={LABS.map((l) => `/${l.slug}`)} />
         <Header />
         <main>{children}</main>
         <Footer />

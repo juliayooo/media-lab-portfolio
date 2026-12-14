@@ -24,8 +24,9 @@
         "text": "Assistant Studio Manager, Media Arts- School of the Museum of Fine Arts",
         "links": [],
         "bullets": [
-          "Technical assistance for the Media Arts department, helping to oversee multi-channel video, the AV DMX lighting grid, animation studio, 16mm editing suite, color grading suite, animation projects suite, sound studio and recording booth.",
-          "Electronics equipment, XR/VR equipment and software management."
+          "Technical assistance for the Media Arts department, multi-channel video, 16mm editing suite, color grading suite, animation projects suite, sound studio and recording booth.",
+          "Managing Animation studio, LED matrix wall, DMX lighting grid.",
+          "Distributing and trainings for electronics equipment, Raspberry Pi, XR/VR equipment and software management."
         ]
       },
       {
@@ -33,12 +34,10 @@
         "text": "Creative Technology Design Assistant- Artists for Humanity",
         "links": [],
         "bullets": [
-          "Collaborate on UX/UI systems and information architectures, as well as development of client-commissioned website builds.",
-          "Contribute to curriculum design for the Creative Technology Studio's program, focusing on STEAM skills based in coding, robotics and digital media.",
-          "Research, design and execute interactive media installations for organizational events.",
-          "Manage teen projects and deadlines for shows, sales and commissions.",
-          "Help participants prepare for careers as artists and developers by teaching concepts of design, coding, self-marketing, planning and educational support.",
-          "Mentoring participants working across design (Figma, Motion), web (HTML, React, JavaScript, APIs, stack architecture), game design (Unity, Blender), and robotics (Arduino, C++)."
+          "Brainstorm and rapidly prototype mission-focused interactive experiences for public events and marketing.",
+          "Research, design, build, and QA interactive installations, websites, data visualizations, and client web apps.",
+          "Develop UX/UI systems and full stack web builds.",
+          "Mentor teens in React, JavaScript, APIs, Unity, Blender, Arduino, and C++; co-design STEAM coding and robotics curriculum."
         ],
         "skills": "Figma, TouchDesigner, Adobe Creative Suite, Blender, JavaScript, HTML, React"
       },
@@ -93,7 +92,7 @@
         "skills": "Adobe Creative Suite, Figma"
       },
       {
-        "year": "2024",
+        "year": "May 2024–Sep 2024",
         "text": "Independent Researcher, Tufts Summer Scholars- Medford, MA, USA",
         "links": [],
         "bullets": [

@@ -21,3 +21,16 @@ cargo-export/raw/
 backup-v1/
 /*.rhl
 __pycache__/
+
+# 3D rooms version and old Cargo 2D site: moved to ../site-archive/ for reference, not part of this site
+cargo-export/
+components/rooms/
+components/CargoPage.tsx
+lib/rooms.ts
+lib/stops.ts
+lib/haptics.ts
+public/scene/
+public/cargo/
+public/grass.png
+content/cargo.json
+site-archive/

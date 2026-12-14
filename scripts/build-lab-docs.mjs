@@ -1,8 +1,9 @@
 // Writes one Markdown doc per lab tab (../TANGIBLEMEDIAPROJS.md, ../FUTURESKETCHESPROJS.md), and ../ABOUTCV.md, from the site's own
-// content, so the docs always match what the site shows. Run from the project folder: node scripts/build-lab-docs.mjs
+// content, so the docs always match what the site shows. Run from the project folder: node scripts/build-lab-docs.mjs (add --about to also rewrite ../ABOUTCV.md)
 // Edit the site (content/labs/*.ts, content/projects.json), then run this; or edit a doc and ask for the site to be updated.
 import fs from "node:fs";
 import path from "node:path";
+import { createRequire } from "node:module";
 
 const OUT = {
   "tangible-media": "../TANGIBLEMEDIAPROJS.md",
@@ -11,36 +12,99 @@ const OUT = {
 
 const projects = JSON.parse(fs.readFileSync("content/projects.json", "utf8"));
 
-/** Reads a lab file (TypeScript with one object literal) without a TypeScript compiler. */
-function loadLab(file) {
-  const src = fs.readFileSync(file, "utf8")
-    .replace(/^import type .*$/m, "")
-    .replace(/^const (\w+): Lab =/m, "const $1 =")
-    .replace(/^export default (\w+);\s*$/m, "return $1;");
-  return new Function(src)();
+/** Loads a lab file (TypeScript) with the project's TypeScript compiler, following its relative imports. */
+const require = createRequire(import.meta.url);
+const ts = require("typescript");
+const loaded = new Map();
+function loadTs(file) {
+  file = path.resolve(file.endsWith(".ts") ? file : `${file}.ts`);
+  if (loaded.has(file)) return loaded.get(file);
+  const js = ts.transpileModule(fs.readFileSync(file, "utf8"), { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 } }).outputText;
+  const module = { exports: {} };
+  const req = (spec) => {
+    if (!spec.startsWith(".")) throw new Error(`${file}: only relative imports are supported (${spec})`);
+    return loadTs(path.join(path.dirname(file), spec));
+  };
+  new Function("exports", "require", "module", js)(module.exports, req, module);
+  loaded.set(file, module.exports);
+  return module.exports;
 }
 
-const labs = fs.readdirSync("content/labs").filter((f) => f.endsWith(".ts")).map((f) => loadLab(path.join("content/labs", f)));
+// Lab files export a default lab; other files in the folder (e.g. visitors.ts) are skipped.
+const labs = fs.readdirSync("content/labs").filter((f) => f.endsWith(".ts"))
+  .map((f) => loadTs(path.join("content/labs", f)).default)
+  .filter((l) => l?.slug && l.categories);
 
-/** The work as this lab shows it: overrides applied, hidden rows dropped. */
+/** Drops body lines containing any of `hide`, then any column left with nothing in it.
+ *  A dropped column's width goes to the last picture column in its row, so the pictures grow into the space. */
+const withoutText = (body, hide) =>
+  body.split("<!-- row -->").map((row) => {
+    const parts = row.split(/(<!-- column[^>]*-->)/);
+    const keep = (t) => t.split("\n").filter((l) => !hide.some((h) => l.includes(h))).join("\n");
+    const cols = [];
+    let freed = 0;
+    for (let i = 1; i < parts.length; i += 2) {
+      const text = keep(parts[i + 1] ?? "");
+      if (text.replace(/[\s\\]/g, "")) cols.push({ marker: parts[i], text });
+      else freed += Number(parts[i].match(/span=(\d+)/)?.[1] ?? 0);
+    }
+    const pic = cols.findLastIndex((c) => c.text.includes("!["));
+    const span = (m) => Number(m.match(/span=(\d+)/)?.[1]);
+    if (freed && pic >= 0 && span(cols[pic].marker)) cols[pic].marker = `<!-- column span=${Math.min(12, span(cols[pic].marker) + freed)} -->`;
+    return keep(parts[0]) + cols.map((c) => c.marker + c.text).join("");
+  }).join("<!-- row -->");
+
+/** The work as this lab shows it: overrides applied, hidden rows and text dropped (as lib/labs.ts does). */
 function labProject(lab, slug) {
   const p = projects.find((x) => x.slug === slug);
   if (!p) throw new Error(`Unknown project ${slug}`);
   const hide = lab.hideRows?.[slug];
-  const body = hide ? p.body.split("<!-- row -->").filter((r) => !hide.some((h) => r.includes(h))).join("<!-- row -->") : p.body;
+  let body = hide ? p.body.split("<!-- row -->").filter((r) => !hide.some((h) => r.includes(h))).join("<!-- row -->") : p.body;
+  const text = lab.hideText?.[slug];
+  if (text) body = withoutText(body, text);
   return { ...p, ...lab.overrides?.[slug], body };
 }
 
 const file = (src) => (src.startsWith("/media/") ? src.slice(7) : src);
 const tidy = (s) => s.replace(/\*{2,3}|\s\*\s|\\$/g, " ").replace(/[ \t]+/g, " ").trim();
+const norm = (s) => s.replace(/[^a-z0-9]/gi, "").toLowerCase();
+const EMBED = /^\s*\[(▶ Video: [^\]]*|Embed|Video)\]\(([^)]+)\)\s*$/;
 
-/** The page body (Cargo-style rows and columns) as the doc's Row / Image / quote list. */
-function pageContent(body) {
+/** The body's rows of columns (raw text), as components/ProjectBody.tsx reads them. */
+function rowsOf(body, strip) {
+  const drop = new Set(strip.map((s) => s.toLowerCase().replace(/\s+/g, " ").trim()));
+  const clean = body.split("\n").filter((l) => !drop.has(l.replace(/[*\\]/g, "").replace(/\s+/g, " ").trim().toLowerCase())).join("\n");
+  return clean.split("<!-- row -->")
+    .map((row) => { const parts = row.split(/<!-- column[^>]*-->/); return parts.map((c) => c.trim()).filter(Boolean); })
+    .filter((cols) => cols.length);
+}
+/** Same as trimIntro() in components/ProjectBody.tsx: drops the intro columns the page header already shows. */
+function trimIntro(rows, summary) {
+  if (!rows[0]) return rows;
+  const plain = (c) => !c.includes("![") && !c.split("\n").some((l) => EMBED.test(l));
+  const out = [...rows[0]];
+  if (out[0] && plain(out[0]) && out[0].length < 120) out.shift();
+  const i = out.findIndex((c) => plain(c) && c.length > 60);
+  if (i >= 0 && summary && norm(out[i]).startsWith(norm(summary).slice(0, 60))) {
+    out.splice(i, 1);
+    if (out[i] && plain(out[i]) && out[i].length <= 130) out.splice(i, 1);
+  }
+  return out.length ? [out, ...rows.slice(1)] : rows.slice(1);
+}
+/** Links (e.g. GitHub) from the first column of the intro row, which the page header shows (introLinks in ProjectBody.tsx). */
+function introLinks(body) {
+  const first = body.split("<!-- row -->").find((r) => r.trim())?.split(/<!-- column span=\w+ -->/).filter((c) => c.trim())[0] ?? "";
+  return [...first.matchAll(/\[([^\]]+)\]\((https?:[^)]+)\)/g)].map((m) => ({ label: m[1].trim(), url: m[2] }));
+}
+
+/** The page body below the header, as the doc's Row / Image / quote list. */
+function pageContent(p) {
+  const art = p.section === "art";
+  let rows = rowsOf(p.body, art ? [] : [p.title, p.dateLabel]);
+  if (art) rows = trimIntro(rows, p.summary);
   const out = [];
   let n = 0;
-  for (const row of body.split("<!-- row -->")) {
-    const cols = row.split(/<!-- column[^>]*-->/).map((c) => c.trim()).filter(Boolean);
-    if (!cols.length) continue;
+  for (const cols of rows) {
     const items = [];
     for (const col of cols) {
       const text = [];
@@ -53,7 +117,7 @@ function pageContent(body) {
       };
       for (const line of col.split("\n")) {
         const img = line.match(/!\[[^\]]*\]\(([^)\s]+)(?:\s+"[^"]*")?\)/);
-        const embed = line.match(/^\s*\[(▶ Video: [^\]]*|Embed|Video)\]\(([^)]+)\)\s*$/);
+        const embed = line.match(EMBED);
         const caption = line.match(/^\*Caption:\*\s*(.*?)\s*$/);
         if (img) { flush(); items.push(`- Image: \`${file(img[1])}\``); }
         else if (embed) { flush(); items.push(`- ${embed[1] === "Embed" ? "Embed" : "Video"}: ${embed[2]}`); }
@@ -65,30 +129,52 @@ function pageContent(body) {
     if (!items.length) continue;
     out.push(`##### Row ${++n}`, "", items.join("\n\n"), "");
   }
-  return out.join("\n");
+  return out.length ? out.join("\n") : "_(nothing below the header)_\n";
 }
 
-function work(lab, slug) {
+/** One work: its card on the tab, then its page from top to bottom. */
+function work(lab, slug, index) {
   const p = labProject(lab, slug);
   const still = fs.existsSync(`public/models/${slug}.png`);
   const note = lab.notes[slug];
+  const links = p.section === "art" ? introLinks(p.body) : [];
+  const short = p.summary && p.summary.length > 180 ? p.summary.slice(0, 178).trimEnd() + "…" : p.summary;
   return [
-    `#### ${p.title}`,
+    `#### ${String(index + 1).padStart(2, "0")} · ${p.title}`,
     "",
     `Page: /${lab.slug}/${slug}`,
     "",
+    "**Card** (on the tab)",
+    "",
+    `- **Cover image:** \`${p.cover ? file(p.cover) : "none"}\``,
+    `- **Date · Materials:** ${p.dateLabel} · ${p.materials ?? ""}`,
     `- **Title:** ${p.title}`,
-    `- **Date:** ${p.dateLabel}`,
-    `- **Materials:** ${p.materials ?? ""}`,
+    `- **Summary:** ${(short ?? "").replace(/\s*\n\s*/g, " ")}`,
     `- **Tools:** ${p.tools ?? ""}`,
-    `- **Summary:** ${p.summary}`,
-    `- **${lab.name}:** ${note ? note.join("\n\n  ") : "_(not written yet)_"}`,
-    `- **Cover image** (on its card): \`${p.cover ? file(p.cover) : "none"}\``,
-    `- **3D model still** (above the materials list): ${still ? `\`models/${slug}.png\`` : "none"}`,
     "",
-    "**Page content**",
+    "**Page header**",
     "",
-    pageContent(p.body),
+    `Back link: ← ${lab.name}`,
+    "",
+    `Title: **${p.title}**`,
+    "",
+    "Summary:",
+    "",
+    ...(p.summary ?? "").split(/\n\s*\n/).flatMap((para) => [`> ${para.trim().replace(/\n/g, "\n> ")}`, ""]),
+    `${lab.name} statement:`,
+    "",
+    ...(note ? note.flatMap((para) => [`> ${para}`, ""]) : ["_(not written yet)_", ""]),
+    "Beside the text:",
+    "",
+    `- **${slug === "diseuse" ? "Render" : "Rhino render"}:** ${still ? `\`models/${slug}.png\`` : "none"}`,
+    `- **Date:** ${p.dateLabel}`,
+    ...(p.materials ? [`- **Materials:** ${p.materials}`] : []),
+    ...(p.tools ? [`- **Tools:** ${p.tools}`] : []),
+    ...(links.length ? [`- **Links:** ${links.map((l) => `[${l.label}](${l.url})`).join(" · ")}`] : []),
+    "",
+    "**Page content** (below the header)",
+    "",
+    pageContent(p),
     "---",
     "",
   ].join("\n");
@@ -100,11 +186,7 @@ for (const lab of labs) {
     "",
     `The **${lab.name}** tab of the application site: /${lab.slug}`,
     "",
-    "This doc mirrors the site. Its sections are the tab's categories, in order; each work lists the fields shown on its card and page, then the page's photo and text rows.",
-    "",
-    "**Intro** (under the tab's heading)",
-    "",
-    lab.lead ?? "",
+    "This doc mirrors the site, in the order the page shows it: the tab's header and visitor photos, then each category with its works. Each work lists its card on the tab, then its own page from top to bottom.",
     "",
     "## Contents",
     "",
@@ -115,17 +197,35 @@ for (const lab of labs) {
     "",
     "---",
     "",
+    "## Tab header",
+    "",
+    "Selected works for",
+    "",
+    `**${lab.name}**`,
+    "",
+    lab.lead ? `> ${lab.lead}` : "_(no intro)_",
+    "",
+    "## Visitor photos",
+    "",
+    "A strip of photos of people with the work, under the header. Credits show when a photo is opened.",
+    "",
+    ...(lab.visitors ?? []).map((v) => `- Image: \`${file(v.src)}\` (${v.alt}${v.credit ? `; credit: ${v.credit}` : ""})`),
+    "",
+    "---",
+    "",
   ];
+  let n = 0;
   lab.categories.forEach((c, i) => {
-    lines.push(`## ${String(i + 1).padStart(2, "0")} — ${c.title}`, "");
+    const count = c.groups.reduce((s, g) => s + g.works.length, 0);
+    lines.push(`## ${String(i + 1).padStart(2, "0")} — ${c.title} (${count} ${count === 1 ? "work" : "works"})`, "");
     for (const g of c.groups) {
       if (g.title) {
         lines.push(`### ${g.title}`, "");
         if (g.intro) lines.push(...g.intro.flatMap((p) => [p, ""]));
         if (g.photos) lines.push("Installation photos:", "", ...g.photos.map((ph) => `- Image: \`${file(ph.src)}\``), "");
-        if (g.still) lines.push(`3D model still (beside the photos): \`${g.still.src.slice(1)}\``, "");
+        if (g.still) lines.push(`Rhino render (beside the photos): \`${g.still.src.slice(1)}\``, "");
       }
-      for (const slug of g.works) lines.push(work(lab, slug));
+      for (const slug of g.works) lines.push(work(lab, slug, n++));
     }
   });
   const out = OUT[lab.slug] ?? `../${lab.slug.toUpperCase().replace(/-/g, "")}PROJS.md`;
@@ -134,7 +234,9 @@ for (const lab of labs) {
 }
 
 // ---------- About & CV ----------
-{
+// ../ABOUTCV.md is often edited by hand, so it is only rewritten when asked: node scripts/build-lab-docs.mjs --about
+if (!process.argv.includes("--about")) console.log("skipped ../ABOUTCV.md (pass --about to rewrite it from the site)");
+else {
   const pages = JSON.parse(fs.readFileSync("content/pages.json", "utf8"));
   const cv = JSON.parse(fs.readFileSync("content/cv.json", "utf8"));
   const skills = new Function(

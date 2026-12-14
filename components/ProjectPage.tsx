@@ -5,6 +5,8 @@ import { existsSync } from "node:fs";
 import path from "node:path";
 
 /** A still of the work's 3D model, if one was rendered into public/models. */
+/** Stills that are not Rhino models (DISEUSE is built from frames of the film), captioned just "Render". */
+const notRhino = new Set(["diseuse"]);
 const modelStill = (slug: string) => (existsSync(path.join(process.cwd(), "public/models", `${slug}.png`)) ? `/models/${slug}.png` : null);
 
 export default function ProjectPage({ p, note }: { p: Project; note?: { label: string; text: string[] } }) {
@@ -35,7 +37,7 @@ export default function ProjectPage({ p, note }: { p: Project; note?: { label: s
           {still && (
             <figure className="model-still">
               <Image src={still} alt={`3D model of ${p.title}`} width={1400} height={1232} sizes="(max-width: 800px) 100vw, 40vw" />
-              <figcaption className="mono muted">RHINO RENDER</figcaption>
+              <figcaption className="mono muted">{notRhino.has(p.slug) ? "RENDER" : "RHINO RENDER"}</figcaption>
             </figure>
           )}
           <dl className="spec mono">

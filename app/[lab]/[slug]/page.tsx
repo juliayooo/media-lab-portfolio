@@ -23,10 +23,23 @@ export default async function Page({ params }: Props) {
   if (!lab || !labSlugs(lab).includes(slug)) notFound();
   const p = labProject(lab, slug);
   const note = lab.notes[slug];
+  // The next work in the tab's order; the last one leads back to the first.
+  const slugs = labSlugs(lab);
+  const nextSlug = slugs[(slugs.indexOf(slug) + 1) % slugs.length];
+  const next = labProject(lab, nextSlug);
   return (
     <>
-      <div className="lab-back page mono"><Link href={`/${lab.slug}`}>← {lab.name}</Link></div>
+      <nav className="lab-back page mono" aria-label="Project navigation">
+        <Link href={`/${lab.slug}`}>← {lab.name}</Link>
+        <Link href={`/${lab.slug}/${nextSlug}`} className="lab-next" aria-label={`Next project: ${next.title}`}>Next: {next.title} →</Link>
+      </nav>
       <ProjectPage p={p} note={note ? { label: lab.name, text: note } : undefined} />
+      <nav className="lab-next-foot page" aria-label="Next project">
+        <Link href={`/${lab.slug}/${nextSlug}`}>
+          <span className="mono">Next project</span>
+          <span className="lab-next-title">{next.title} →</span>
+        </Link>
+      </nav>
     </>
   );
 }

@@ -100,6 +100,15 @@ function blocks(cols: Col[]): Block[] {
   return out;
 }
 
+/** An opening row that leaves columns empty lets its strip of two or more pictures grow by up to three of them,
+ *  so a short first strip (e.g. two photos in six columns) doesn't sit lopsided. */
+function widenFirst(bs: Block[]): Block[] {
+  const left = 12 - bs.reduce((n, b) => n + b.span, 0);
+  const strip = bs.find((b) => b.kind === "strip" && b.pics.length >= 2);
+  if (left > 0 && strip) strip.span += Math.min(left, 3);
+  return bs;
+}
+
 function Strip({ pics }: { pics: Pic[] }) {
   return (
     <>
@@ -165,7 +174,7 @@ export default function ProjectBody({ body, strip, intro }: { body: string; stri
     <Lightbox>
       {rows.map((cols, r) => (
         <div className="body-row" key={r}>
-          {blocks(cols).map((b, i) => b.kind === "strip" ? (
+          {(r === 0 ? widenFirst(blocks(cols)) : blocks(cols)).map((b, i) => b.kind === "strip" ? (
             <div className="body-col strip" key={i} style={{ gridColumn: `span ${b.span}` }}><Strip pics={b.pics} /></div>
           ) : (
             <div className="body-col" key={i} style={{ gridColumn: `span ${b.span}` }}>
