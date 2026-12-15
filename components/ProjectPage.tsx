@@ -1,5 +1,5 @@
 import { type Project } from "@/lib/content";
-import ProjectBody, { introLinks } from "./ProjectBody";
+import ProjectBody, { githubLinks, introLinks } from "./ProjectBody";
 import Image from "next/image";
 import { existsSync } from "node:fs";
 import path from "node:path";
@@ -16,7 +16,10 @@ export default function ProjectPage({ p, note }: { p: Project; note?: { label: s
     ["Tools", p.tools],
   ].filter(([, v]) => v);
   const art = p.section === "art";
-  const links = art ? introLinks(p.body) : [];
+  // Header links: the intro row's links, plus every GitHub link on the page, once each.
+  const links = [...(art ? introLinks(p.body) : []), ...githubLinks(p.body)]
+    .map((l) => (/^github$/i.test(l.label) ? { ...l, label: "GitHub" } : l))
+    .filter((l, i, all) => all.findIndex((o) => o.url === l.url) === i);
   const still = modelStill(p.slug);
 
   return (

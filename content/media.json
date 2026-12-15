@@ -442,5 +442,33 @@
  "/media/nsc-report-7.jpg": {
   "w": 1530,
   "h": 1980
+ },
+ "/media/TOUCHID.jpg": {
+  "w": 1064,
+  "h": 1596
+ },
+ "/media/polaroid-code-enlarge.png": {
+  "w": 1044,
+  "h": 1028
+ },
+ "/media/polaroid-code-regions.png": {
+  "w": 1088,
+  "h": 1458
+ },
+ "/media/landline-booth.jpg": {
+  "w": 1350,
+  "h": 1800
+ },
+ "/media/summer-scholars-1.jpg": {
+  "w": 1192,
+  "h": 1684
+ },
+ "/media/summer-scholars-3.jpg": {
+  "w": 1192,
+  "h": 1684
+ },
+ "/media/summer-scholars-5.jpg": {
+  "w": 1192,
+  "h": 1684
  }
 }

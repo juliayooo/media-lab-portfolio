@@ -29,6 +29,22 @@ export default function Header() {
     return () => { window.removeEventListener("keydown", onKey); window.removeEventListener("pointerdown", onDown); };
   }, [open]);
 
+  // On the About page the CV follows the bio. Once it reaches the top half of the screen, the menu marks CV instead of About.
+  const [atCv, setAtCv] = useState(false);
+  useEffect(() => {
+    if (!path.startsWith("/about")) { setAtCv(false); return; }
+    const check = () => {
+      const cv = document.getElementById("cv");
+      setAtCv(!!cv && cv.getBoundingClientRect().top < window.innerHeight * 0.5);
+    };
+    check();
+    window.addEventListener("scroll", check, { passive: true });
+    window.addEventListener("resize", check);
+    return () => { window.removeEventListener("scroll", check); window.removeEventListener("resize", check); };
+  }, [path]);
+  const current = (href: string) =>
+    href === "/cv" ? path.startsWith("/cv") || atCv : href === "/about" ? path.startsWith("/about") && !atCv : path.startsWith(href);
+
   return (
     <header ref={header} className={`site-header${open ? " menu-open" : ""}`}>
       <Link href="/" className="brand" aria-label="Julia Yoo, home" onClick={() => setOpen(false)}>JULIA YOO</Link>
@@ -37,7 +53,7 @@ export default function Header() {
       </button>
       <nav id="site-nav" className={`nav mono${open ? " open" : ""}`} aria-label="Main">
         {LINKS.map((l) => (
-          <Link key={l.href} href={l.href} aria-current={path.startsWith(l.href) ? "page" : undefined} onClick={() => setOpen(false)}>
+          <Link key={l.href} href={l.href} aria-current={current(l.href) ? "page" : undefined} onClick={() => setOpen(false)}>
             {l.label}
           </Link>
         ))}

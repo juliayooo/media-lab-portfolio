@@ -6,11 +6,11 @@ function split(text: string) {
   return i > 0 ? [text.slice(0, i).trim(), text.slice(i + 2).trim()] : [text, ""];
 }
 
-/** The CV, with the resume's roles merged in. */
+/** The CV, with the resume's roles merged in. On its own page, and at the end of the About page (with an id, and an h2 title). */
 export default function CvContent({ id }: { id?: string }) {
   return (
     <div className="page cv-page" id={id}>
-      <header className="cv-head"><h1 className="display">CV</h1></header>
+      <header className="cv-head">{id ? <h2 className="display">CV</h2> : <h1 className="display">CV</h1>}</header>
       {cv.map((sec) => (
         <section key={sec.heading} className="cv-section">
           <h2 className="mono">{sec.heading.replace("Exhibition", "Exhibitions")}</h2>

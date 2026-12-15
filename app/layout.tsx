@@ -10,7 +10,7 @@ import { LABS } from "@/lib/labs";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://juliayoo.com"),
+  metadataBase: new URL("https://media-lab-portfolio.vercel.app"),
   title: { default: "Julia Yoo", template: "%s — Julia Yoo" },
   description:
     "Julia Yoo is a multidisciplinary artist from Toronto based in Boston, working across sculptural installation, interactivity, data and computation.",

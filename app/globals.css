@@ -327,3 +327,13 @@ a .c-zoom img { cursor: pointer; }
   flex: none; height: clamp(240px, 34vw, 460px); width: auto; object-fit: cover;
   scroll-snap-align: start; cursor: zoom-in; background: var(--bg-soft);
 }
+
+/* A lab tab's statement: several paragraphs under a small label. */
+.lab-statement h2 { margin: 0 0 0.8rem; }
+.lab-statement .lead { max-width: 62ch; font-size: 1.15rem; line-height: 1.55; margin: 0 0 0.9em; }
+.lab-statement .lead:last-child { margin-bottom: 0; }
+/* A line break inside a statement paragraph stays a line break. */
+.lab-note p { white-space: pre-line; }
+
+/* The CV at the end of the About page: less top space than on its own page. */
+#cv.cv-page { padding-top: 4rem; scroll-margin-top: var(--header-h); }

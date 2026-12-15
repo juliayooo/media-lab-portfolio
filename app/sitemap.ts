@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { labHref, labSlugs, LABS } from "@/lib/labs";
 
-const SITE = "https://juliayoo.com";
+const SITE = "https://media-lab-portfolio.vercel.app";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

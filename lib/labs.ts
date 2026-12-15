@@ -8,7 +8,10 @@ import criticalMatter from "@/content/labs/critical-matter";
 export type Lab = {
   slug: string;
   name: string;
+  /** The tab's opening text. Paragraphs are separated by a blank line. */
   lead?: string;
+  /** Small label above the lead, e.g. "Statement". */
+  leadLabel?: string;
   /** Photos of people with the work, shown before the projects. */
   visitors?: VisitorPhoto[];
   categories: { title: string; groups: { title?: string; intro?: string[]; photos?: { src: string; alt: string }[]; still?: { src: string; alt: string }; works: string[] }[] }[];

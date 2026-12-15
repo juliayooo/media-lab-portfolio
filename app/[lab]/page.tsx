@@ -12,7 +12,7 @@ export const generateStaticParams = () => LABS.map((l) => ({ lab: l.slug }));
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const lab = getLab((await params).lab);
-  return lab ? { title: lab.name, description: lab.lead } : {};
+  return lab ? { title: lab.name, description: lab.lead?.split(/\n\s*\n/)[0] } : {};
 }
 
 export default async function LabPage({ params }: Props) {
@@ -26,7 +26,12 @@ export default async function LabPage({ params }: Props) {
           <p className="lab-kicker">Selected works for</p>
           <h1 className="display" style={{ fontSize: "var(--fs-display)" }}>{lab.name}</h1>
         </hgroup>
-        {lab.lead && <p className="lead">{lab.lead}</p>}
+        {lab.lead && (
+          <div className={lab.leadLabel ? "lab-statement" : undefined}>
+            {lab.leadLabel && <h2 className="eyebrow mono">{lab.leadLabel}</h2>}
+            {lab.lead.split(/\n\s*\n/).map((para, i) => <p key={i} className="lead">{para}</p>)}
+          </div>
+        )}
       </header>
 
       {lab.visitors && (

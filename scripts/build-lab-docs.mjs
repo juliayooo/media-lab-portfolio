@@ -74,7 +74,7 @@ const EMBED = /^\s*\[(▶ Video: [^\]]*|Embed|Video)\]\(([^)]+)\)\s*$/;
 function rowsOf(body, strip) {
   const drop = new Set(strip.map((s) => s.toLowerCase().replace(/\s+/g, " ").trim()));
   const clean = body.split("\n").filter((l) => !drop.has(l.replace(/[*\\]/g, "").replace(/\s+/g, " ").trim().toLowerCase())).join("\n");
-  return clean.split("<!-- row -->")
+  return clean.replace(GITHUB, "").split("<!-- row -->")
     .map((row) => { const parts = row.split(/<!-- column[^>]*-->/); return parts.map((c) => c.trim()).filter(Boolean); })
     .filter((cols) => cols.length);
 }
@@ -91,6 +91,10 @@ function trimIntro(rows, summary) {
   }
   return out.length ? [out, ...rows.slice(1)] : rows.slice(1);
 }
+/** GitHub links: shown in the page header's Links, left out of the body (githubLinks in ProjectBody.tsx). */
+const GITHUB = /\[\s*github\s*\]\((https?:\/\/github\.com\/[^)\s]+)\)/gi;
+const githubLinks = (body) => [...new Set([...body.matchAll(GITHUB)].map((m) => m[1]))].map((url) => ({ label: "GitHub", url }));
+
 /** Links (e.g. GitHub) from the first column of the intro row, which the page header shows (introLinks in ProjectBody.tsx). */
 function introLinks(body) {
   const first = body.split("<!-- row -->").find((r) => r.trim())?.split(/<!-- column span=\w+ -->/).filter((c) => c.trim())[0] ?? "";
@@ -137,7 +141,9 @@ function work(lab, slug, index) {
   const p = labProject(lab, slug);
   const still = fs.existsSync(`public/models/${slug}.png`);
   const note = lab.notes[slug];
-  const links = p.section === "art" ? introLinks(p.body) : [];
+  const links = [...(p.section === "art" ? introLinks(p.body) : []), ...githubLinks(p.body)]
+    .map((l) => (/^github$/i.test(l.label) ? { ...l, label: "GitHub" } : l))
+    .filter((l, i, all) => all.findIndex((o) => o.url === l.url) === i);
   const short = p.summary && p.summary.length > 180 ? p.summary.slice(0, 178).trimEnd() + "…" : p.summary;
   return [
     `#### ${String(index + 1).padStart(2, "0")} · ${p.title}`,
@@ -163,7 +169,7 @@ function work(lab, slug, index) {
     ...(p.summary ?? "").split(/\n\s*\n/).flatMap((para) => [`> ${para.trim().replace(/\n/g, "\n> ")}`, ""]),
     `${lab.name} statement:`,
     "",
-    ...(note ? note.flatMap((para) => [`> ${para}`, ""]) : ["_(not written yet)_", ""]),
+    ...(note ? note.flatMap((para) => [`> ${para.replace(/\n/g, "\n> ")}`, ""]) : ["_(not written yet)_", ""]),
     "Beside the text:",
     "",
     `- **${slug === "diseuse" ? "Render" : "Rhino render"}:** ${still ? `\`models/${slug}.png\`` : "none"}`,
@@ -203,7 +209,8 @@ for (const lab of labs) {
     "",
     `**${lab.name}**`,
     "",
-    lab.lead ? `> ${lab.lead}` : "_(no intro)_",
+    ...(lab.leadLabel ? [`${lab.leadLabel}:`, ""] : []),
+    lab.lead ? lab.lead.split(/\n\s*\n/).map((para) => `> ${para}`).join("\n\n") : "_(no intro)_",
     "",
     "## Visitor photos",
     "",

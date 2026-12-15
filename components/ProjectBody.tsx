@@ -30,6 +30,12 @@ function toSegments(text: string): Segment[] {
 
 const IMAGE = /!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?\)/g;
 
+/** GitHub links in the body. The page header lists them under Links, so the body leaves them out. */
+const GITHUB = /\[\s*github\s*\]\((https?:\/\/github\.com\/[^)\s]+)\)/gi;
+export function githubLinks(body: string) {
+  return [...new Set([...body.matchAll(GITHUB)].map((m) => m[1]))].map((url) => ({ label: "GitHub", url }));
+}
+
 /** Photo credits stay off the page: each caption moves into its image's alt text and shows when the image is opened.
  *  A plural credit ("Photos courtesy …") also goes to the row's other images. */
 function withCredits(body: string) {
@@ -60,10 +66,15 @@ export function parseBody(body: string, strip: string[] = []): Col[][] {
     .map((row) => {
       const parts = row.split(/<!-- column span=(\w+) -->/);
       const cols: Col[] = [];
-      if (parts[0].trim()) cols.push({ span: 12, segments: toSegments(parts[0]) });
+      if (parts[0].replace(GITHUB, "").trim()) cols.push({ span: 12, segments: toSegments(parts[0].replace(GITHUB, "")) });
       for (let i = 1; i < parts.length; i += 2) {
         const span = parts[i] === "auto" ? null : Number(parts[i]);
-        cols.push({ span, segments: toSegments(parts[i + 1] ?? "") });
+        const text = parts[i + 1] ?? "";
+        const segments = toSegments(text.replace(GITHUB, ""));
+        // A column that held only a GitHub link is dropped (the link moved to the header).
+        if (!segments.length && GITHUB.test(text)) { GITHUB.lastIndex = 0; continue; }
+        GITHUB.lastIndex = 0;
+        cols.push({ span, segments });
       }
       const autos = cols.filter((c) => c.span === null).length;
       const fixed = cols.reduce((n, c) => n + (c.span ?? 0), 0);
